@@ -1,0 +1,324 @@
+{
+"jobs": [
+{
+"name": "dino_trike_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Triceratops dinosaur, a huge four-legged reptile with grey-green scaly skin, a big bony frill at the back of its head, two long horns above its eyes and one short horn on its beaked nose, a parrot-like beak, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9300,
+"style": "plain"
+},
+{
+"name": "dino_trike_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Triceratops dinosaur, a huge four-legged reptile with grey-green scaly skin, a big bony frill at the back of its head, two long horns above its eyes and one short horn on its beaked nose, a parrot-like beak, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9307,
+"style": "plain"
+},
+{
+"name": "dino_trike_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Triceratops dinosaur, a huge four-legged reptile with grey-green scaly skin, a big bony frill at the back of its head, two long horns above its eyes and one short horn on its beaked nose, a parrot-like beak, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9314,
+"style": "plain"
+},
+{
+"name": "dino_trike_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Triceratops dinosaur, a huge four-legged reptile with grey-green scaly skin, a big bony frill at the back of its head, two long horns above its eyes and one short horn on its beaked nose, a parrot-like beak, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9321,
+"style": "plain"
+},
+{
+"name": "dino_trike_b_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Triceratops dinosaur as big as an elephant, four sturdy legs, a wide shield-shaped bony neck frill, three horns on its face, a hooked beak, long thick tail, no fur, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9328,
+"style": "plain"
+},
+{
+"name": "dino_trike_b_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Triceratops dinosaur as big as an elephant, four sturdy legs, a wide shield-shaped bony neck frill, three horns on its face, a hooked beak, long thick tail, no fur, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9335,
+"style": "plain"
+},
+{
+"name": "dino_trike_b_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Triceratops dinosaur as big as an elephant, four sturdy legs, a wide shield-shaped bony neck frill, three horns on its face, a hooked beak, long thick tail, no fur, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9342,
+"style": "plain"
+},
+{
+"name": "dino_trike_b_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Triceratops dinosaur as big as an elephant, four sturdy legs, a wide shield-shaped bony neck frill, three horns on its face, a hooked beak, long thick tail, no fur, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9349,
+"style": "plain"
+},
+{
+"name": "dino_stego_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus dinosaur, a big four-legged reptile with a tiny narrow head low to the ground, two rows of tall pointed diamond-shaped plates along its arched back, four long spikes on the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9356,
+"style": "plain"
+},
+{
+"name": "dino_stego_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus dinosaur, a big four-legged reptile with a tiny narrow head low to the ground, two rows of tall pointed diamond-shaped plates along its arched back, four long spikes on the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9363,
+"style": "plain"
+},
+{
+"name": "dino_stego_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Stegosaurus dinosaur, a big four-legged reptile with a tiny narrow head low to the ground, two rows of tall pointed diamond-shaped plates along its arched back, four long spikes on the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9370,
+"style": "plain"
+},
+{
+"name": "dino_stego_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Stegosaurus dinosaur, a big four-legged reptile with a tiny narrow head low to the ground, two rows of tall pointed diamond-shaped plates along its arched back, four long spikes on the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9377,
+"style": "plain"
+},
+{
+"name": "dino_stego_b_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus dinosaur with a very small beaked head, a high arched back covered in two rows of big orange bony plates, short front legs, long back legs and a spiked tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9384,
+"style": "plain"
+},
+{
+"name": "dino_stego_b_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus dinosaur with a very small beaked head, a high arched back covered in two rows of big orange bony plates, short front legs, long back legs and a spiked tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9391,
+"style": "plain"
+},
+{
+"name": "dino_stego_b_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Stegosaurus dinosaur with a very small beaked head, a high arched back covered in two rows of big orange bony plates, short front legs, long back legs and a spiked tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9398,
+"style": "plain"
+},
+{
+"name": "dino_stego_b_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Stegosaurus dinosaur with a very small beaked head, a high arched back covered in two rows of big orange bony plates, short front legs, long back legs and a spiked tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9405,
+"style": "plain"
+},
+{
+"name": "dino_anky_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus dinosaur, a low wide four-legged armored reptile as big as a car, its back covered in bony studded armor plates and spikes along its sides, a heavy round bony club at the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9412,
+"style": "plain"
+},
+{
+"name": "dino_anky_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus dinosaur, a low wide four-legged armored reptile as big as a car, its back covered in bony studded armor plates and spikes along its sides, a heavy round bony club at the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9419,
+"style": "plain"
+},
+{
+"name": "dino_anky_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at an Ankylosaurus dinosaur, a low wide four-legged armored reptile as big as a car, its back covered in bony studded armor plates and spikes along its sides, a heavy round bony club at the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9426,
+"style": "plain"
+},
+{
+"name": "dino_anky_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at an Ankylosaurus dinosaur, a low wide four-legged armored reptile as big as a car, its back covered in bony studded armor plates and spikes along its sides, a heavy round bony club at the end of its tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9433,
+"style": "plain"
+},
+{
+"name": "dino_anky_b_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an armored Ankylosaurus dinosaur with a broad flat body, rows of bony knobs and side spikes, a small triangular head with horns at the back corners, a big bone club on its long tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9440,
+"style": "plain"
+},
+{
+"name": "dino_anky_b_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an armored Ankylosaurus dinosaur with a broad flat body, rows of bony knobs and side spikes, a small triangular head with horns at the back corners, a big bone club on its long tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9447,
+"style": "plain"
+},
+{
+"name": "dino_anky_b_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at an armored Ankylosaurus dinosaur with a broad flat body, rows of bony knobs and side spikes, a small triangular head with horns at the back corners, a big bone club on its long tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9454,
+"style": "plain"
+},
+{
+"name": "dino_anky_b_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at an armored Ankylosaurus dinosaur with a broad flat body, rows of bony knobs and side spikes, a small triangular head with horns at the back corners, a big bone club on its long tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9461,
+"style": "plain"
+},
+{
+"name": "dino_trex_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Tyrannosaurus rex dinosaur standing on two big hind legs with its body level and long tail held straight out behind, a huge head with big teeth, tiny two-fingered arms, green-brown scaly skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9468,
+"style": "plain"
+},
+{
+"name": "dino_trex_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Tyrannosaurus rex dinosaur standing on two big hind legs with its body level and long tail held straight out behind, a huge head with big teeth, tiny two-fingered arms, green-brown scaly skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9475,
+"style": "plain"
+},
+{
+"name": "dino_trex_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Tyrannosaurus rex dinosaur standing on two big hind legs with its body level and long tail held straight out behind, a huge head with big teeth, tiny two-fingered arms, green-brown scaly skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9482,
+"style": "plain"
+},
+{
+"name": "dino_trex_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Tyrannosaurus rex dinosaur standing on two big hind legs with its body level and long tail held straight out behind, a huge head with big teeth, tiny two-fingered arms, green-brown scaly skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9489,
+"style": "plain"
+},
+{
+"name": "dino_raptor_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Velociraptor dinosaur the size of a turkey, standing on two legs, covered in brown feathers, a long feathered tail, a narrow snout, feathered arms like small wings, a big curved claw on each foot, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9496,
+"style": "plain"
+},
+{
+"name": "dino_raptor_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Velociraptor dinosaur the size of a turkey, standing on two legs, covered in brown feathers, a long feathered tail, a narrow snout, feathered arms like small wings, a big curved claw on each foot, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9503,
+"style": "plain"
+},
+{
+"name": "dino_raptor_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Velociraptor dinosaur the size of a turkey, standing on two legs, covered in brown feathers, a long feathered tail, a narrow snout, feathered arms like small wings, a big curved claw on each foot, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9510,
+"style": "plain"
+},
+{
+"name": "dino_raptor_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Velociraptor dinosaur the size of a turkey, standing on two legs, covered in brown feathers, a long feathered tail, a narrow snout, feathered arms like small wings, a big curved claw on each foot, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9517,
+"style": "plain"
+},
+{
+"name": "dino_para_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Parasaurolophus dinosaur, a large plant-eating duck-billed dinosaur standing on four legs, with a long curved tube-shaped crest sweeping backwards from its head, green and tan striped skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9524,
+"style": "plain"
+},
+{
+"name": "dino_para_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Parasaurolophus dinosaur, a large plant-eating duck-billed dinosaur standing on four legs, with a long curved tube-shaped crest sweeping backwards from its head, green and tan striped skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9531,
+"style": "plain"
+},
+{
+"name": "dino_para_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Parasaurolophus dinosaur, a large plant-eating duck-billed dinosaur standing on four legs, with a long curved tube-shaped crest sweeping backwards from its head, green and tan striped skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9538,
+"style": "plain"
+},
+{
+"name": "dino_para_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Parasaurolophus dinosaur, a large plant-eating duck-billed dinosaur standing on four legs, with a long curved tube-shaped crest sweeping backwards from its head, green and tan striped skin, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9545,
+"style": "plain"
+},
+{
+"name": "dino_brachio_a_yard_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Brachiosaurus dinosaur, an enormous long-necked plant eater taller than the house, its very long neck raised high, front legs longer than back legs, small head, thick tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9552,
+"style": "plain"
+},
+{
+"name": "dino_brachio_a_yard_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Brachiosaurus dinosaur, an enormous long-necked plant eater taller than the house, its very long neck raised high, front legs longer than back legs, small head, thick tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9559,
+"style": "plain"
+},
+{
+"name": "dino_brachio_a_porch_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Brachiosaurus dinosaur, an enormous long-necked plant eater taller than the house, its very long neck raised high, front legs longer than back legs, small head, thick tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9566,
+"style": "plain"
+},
+{
+"name": "dino_brachio_a_porch_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a 1950s family of four on their back porch looking at a Brachiosaurus dinosaur, an enormous long-necked plant eater taller than the house, its very long neck raised high, front legs longer than back legs, small head, thick tail, whole animal visible. The dinosaur is anatomically accurate like a museum reconstruction. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9573,
+"style": "plain"
+}
+]
+}
