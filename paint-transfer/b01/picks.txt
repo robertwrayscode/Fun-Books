@@ -50,14 +50,14 @@ p63_s2 -> out\b01_r1\p63_s2_v0.jpg | r1: first variant not rejected
 p66_s2 -> out\b01_r1\p66_s2_v3.jpg | v3 best hand per r1
 p66_s5 -> out\b01_r1\p66_s5_v3.jpg | r1: three fires in a triangle as prompted (v0 shows only two)
 p68_s4 -> out\b01_r1\p68_s4_v3.jpg | r1: woman leaning out of the side window as prompted; no lettering
-p68_s5 -> out\b01_r1\p68_s5_v0.jpg | FLAG NO ACCEPTABLE VERSION: all 4 have lettering/signature (v0 least: small signature in bottom-right corner; re-roll or crop)
+p68_s5 -> out\b01_r4\p68_s5_r4v5.jpg | r4: no signature (corners checked), serious expressions, smoking car behind
 p70_s4 -> out\b01_r1\p70_s4_v1.jpg | r1: first variant not rejected (rejected v0)
 p72_s1 -> out\b01_r1\p72_s1_v0.jpg | r1: first variant not rejected
 p72_s3 -> out\b01_r1\p72_s3_v0.jpg | r1: first variant not rejected (rejected v1)
 p73_s6 -> out\b01_r1\p73_s6_v0.jpg | r1: first variant not rejected
 p74_s5 -> out\b01_r1\p74_s5_v0.jpg | r1: first variant not rejected
 p76_s5 -> out\b01_r1\p76_s5_v0.jpg | r1: first variant not rejected
-p76_s6 -> out\b01_r3\p76_s6_r3v0.jpg | r3: enamel washtub on legs with crank, no glass door/text; FLAG not a true two-roller wringer
+p76_s6 -> out\b01_r4\p76_s6_r4v3.jpg | r4: top-loader with two-roller hand-crank wringer, jacket zipped, basket, no text; FLAG cabinet body looks more modern than 1950s tub-on-legs (v0/v1/v4/v5 front-loaders, v2 fake badge text)
 p77_s4 -> out\b01_r1\p77_s4_v0.jpg | r1: first variant not rejected
 p77_s5 -> out\b01_r1\p77_s5_v0.jpg | r1: first variant not rejected
 p78_s2 -> out\b01_r1\p78_s2_v0.jpg | r1: first variant not rejected
@@ -65,6 +65,6 @@ p78_s5 -> out\b01_r1\p78_s5_v0.jpg | r1: first variant not rejected
 p78_s6 -> out\b01_r1\p78_s6_v0.jpg | r1: first variant not rejected
 p79_s3 -> out\b01_r1\p79_s3_v0.jpg | r1: first variant not rejected
 p80_s4 -> out\b01_r1\p80_s4_v0.jpg | r1: first variant not rejected
-p81_s1 -> out\b01_r1\p81_s1_v0.jpg | r1: first variant not rejected
+p81_s1 -> out\b01_r4\p81_s1_r4v0.jpg | r4: one darning egg going into the sock, no lettering (egg at the cuff rather than visibly under a heel hole)
 p81_s2 -> out\b01_r1\p81_s2_v0.jpg | r1: first variant not rejected
-p81_s4 -> out\b01_r1\p81_s4_v0.jpg | r1: first variant not rejected
+p81_s4 -> out\b01_r4\p81_s4_r4v4.jpg | r4: sock stretched over one darning egg, needle and grey yarn, good hands (small second needle in left hand)
