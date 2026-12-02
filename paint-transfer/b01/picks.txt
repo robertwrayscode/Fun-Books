@@ -1,0 +1,70 @@
+Book 1 audit picks (69 keys)
+p01_cover -> out\b01_r1\p01_cover_v2.jpg | r1: v2 only version with no lettering (v0,v1,v3 have fake title text)
+p13_chapter -> out\b01_r1\p13_chapter_v2.jpg | r1: v1 has a faint signature bottom-right; v2 clean
+p04_exlib -> out\b01_r1\p04_exlib_v0.jpg | r1: first variant not rejected (rejected v3)
+p29_chapter -> out\b01_r2\p29_chapter_r2v1.jpg | r2: only version with single black kettle, no lettering
+p15_s3 -> out\b01_r1\p15_s3_v0.jpg | r1: first variant not rejected
+p16_s4 -> out\b01_r1\p16_s4_v0.jpg | r1: first variant not rejected
+p16_s5 -> out\b01_r1\p16_s5_v0.jpg | r1: first variant not rejected
+p17_s5 -> out\b01_r1\p17_s5_v0.jpg | r1: first variant not rejected (rejected v1)
+p18_s4 -> out\b01_r1\p18_s4_v1.jpg | r1: v0 has a clear signature bottom-right; v1 clean
+p18_s6 -> out\b01_r1\p18_s6_v1.jpg | r1: v0 has a signature bottom-right; v1 clean
+p19_s4 -> out\b01_r1\p19_s4_v0.jpg | r1: first variant not rejected
+p23_s1 -> out\b01_r1\p23_s1_v0.jpg | r1: first variant not rejected
+p24_s3 -> out\b01_r1\p24_s3_v0.jpg | r1: first variant not rejected (rejected v3)
+p24_s4 -> out\b01_r1\p24_s4_v0.jpg | r1: first variant not rejected
+p26_s3 -> out\b01_r2\p26_s3_r2v3.jpg | r2: daylight, drying rack with cheesecloth
+p27_s3 -> out\b01_r1\p27_s3_v0.jpg | r1: first variant not rejected (rejected v2)
+p27_s6 -> out\b01_r1\p27_s6_v0.jpg | r1: first variant not rejected (rejected v3)
+p28_s4 -> out\b01_r1\p28_s4_v0.jpg | r1: first variant not rejected
+p31_s4 -> out\b01_r1\p31_s4_v0.jpg | r1: first variant not rejected (rejected v3)
+p32_s1 -> out\b01_r1\p32_s1_v0.jpg | r1: first variant not rejected (rejected v1)
+p32_s4 -> out\b01_r1\p32_s4_v0.jpg | r1: first variant not rejected
+p32_s5 -> out\b01_r1\p32_s5_v0.jpg | r1: first variant not rejected
+p35_s4 -> out\b01_r1\p35_s4_v1.jpg | r1: v0 has a faint signature bottom-right; v1 clean
+p36_s6 -> out\b01_r1\p36_s6_v0.jpg | r1: first variant not rejected
+p38_s2 -> out\b01_r1\p38_s2_v1.jpg | milder blood (v0/v3 rejected)
+p39_s6 -> out\b01_r2\p39_s6_r2v0.jpg | r2: calendar near blank (tiny specks only)
+p42_s5 -> out\b01_r1\p42_s5_v0.jpg | r1: first variant not rejected
+p43_s3 -> out\b01_r1\p43_s3_v0.jpg | r1: first variant not rejected
+p45_s1 -> out\b01_r1\p45_s1_v0.jpg | r1: first variant not rejected
+p46_s4 -> out\b01_r1\p46_s4_v0.jpg | r1: first variant not rejected
+p46_s6 -> out\b01_r1\p46_s6_v0.jpg | r1: first variant not rejected
+p47_s1 -> out\b01_r1\p47_s1_v1.jpg | r1: v1 matches prompt exactly (first course of bricks, square with gap); others show finished stoves
+p47_s2 -> out\b01_r1\p47_s2_v0.jpg | r1: first variant not rejected
+p47_s4 -> out\b01_r2\p47_s4_r2v2.jpg | r2: fire contained in firebox, bare dirt
+p47_s5 -> out\b01_r1\p47_s5_v0.jpg | r1: first variant not rejected
+p48_s4 -> out\b01_r1\p48_s4_v0.jpg | r1: first variant not rejected
+p50_s4 -> out\b01_r1\p50_s4_v0.jpg | modern phone matches prompt (Faraday can)
+p51_s1 -> out\b01_r1\p51_s1_v0.jpg | r1: first variant not rejected (rejected v2)
+p54_s3 -> out\b01_r2\p54_s3_r2v0.jpg | r2: daylight, staple gun, good hands
+p54_s4 -> out\b01_r2\p54_s4_r2v0.jpg | r2: daylight, plain unmarked burlap sack
+p54_s5 -> out\b01_r2\p54_s5_r2v1.jpg | r2: daylight, clean
+p55_s4 -> out\b01_r2\p55_s4_r2v0.jpg | r2: daylight, bare soil kept around trunk
+p57_s5 -> out\b01_r1\p57_s5_v0.jpg | r1: first variant not rejected
+p57_s6 -> out\b01_r1\p57_s6_v0.jpg | r1: first variant not rejected
+p61_s4 -> out\b01_r1\p61_s4_v1.jpg | r1: v0 has a signature bottom-left; v1 clean
+p62_s4 -> out\b01_r1\p62_s4_v1.jpg | r1: first variant not rejected (rejected v0,v3)
+p62_s5 -> out\b01_r1\p62_s5_v0.jpg | r1: first variant not rejected
+p63_s2 -> out\b01_r1\p63_s2_v0.jpg | r1: first variant not rejected
+p66_s2 -> out\b01_r1\p66_s2_v3.jpg | v3 best hand per r1
+p66_s5 -> out\b01_r1\p66_s5_v3.jpg | r1: three fires in a triangle as prompted (v0 shows only two)
+p68_s4 -> out\b01_r1\p68_s4_v3.jpg | r1: woman leaning out of the side window as prompted; no lettering
+p68_s5 -> out\b01_r1\p68_s5_v0.jpg | FLAG NO ACCEPTABLE VERSION: all 4 have lettering/signature (v0 least: small signature in bottom-right corner; re-roll or crop)
+p70_s4 -> out\b01_r1\p70_s4_v1.jpg | r1: first variant not rejected (rejected v0)
+p72_s1 -> out\b01_r1\p72_s1_v0.jpg | r1: first variant not rejected
+p72_s3 -> out\b01_r1\p72_s3_v0.jpg | r1: first variant not rejected (rejected v1)
+p73_s6 -> out\b01_r1\p73_s6_v0.jpg | r1: first variant not rejected
+p74_s5 -> out\b01_r1\p74_s5_v0.jpg | r1: first variant not rejected
+p76_s5 -> out\b01_r1\p76_s5_v0.jpg | r1: first variant not rejected
+p76_s6 -> out\b01_r3\p76_s6_r3v0.jpg | r3: enamel washtub on legs with crank, no glass door/text; FLAG not a true two-roller wringer
+p77_s4 -> out\b01_r1\p77_s4_v0.jpg | r1: first variant not rejected
+p77_s5 -> out\b01_r1\p77_s5_v0.jpg | r1: first variant not rejected
+p78_s2 -> out\b01_r1\p78_s2_v0.jpg | r1: first variant not rejected
+p78_s5 -> out\b01_r1\p78_s5_v0.jpg | r1: first variant not rejected
+p78_s6 -> out\b01_r1\p78_s6_v0.jpg | r1: first variant not rejected
+p79_s3 -> out\b01_r1\p79_s3_v0.jpg | r1: first variant not rejected
+p80_s4 -> out\b01_r1\p80_s4_v0.jpg | r1: first variant not rejected
+p81_s1 -> out\b01_r1\p81_s1_v0.jpg | r1: first variant not rejected
+p81_s2 -> out\b01_r1\p81_s2_v0.jpg | r1: first variant not rejected
+p81_s4 -> out\b01_r1\p81_s4_v0.jpg | r1: first variant not rejected
