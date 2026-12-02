@@ -1,0 +1,228 @@
+{
+"jobs": [
+{
+"name": "dino2_stego_c_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9500,
+"style": "plain"
+},
+{
+"name": "dino2_stego_c_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9507,
+"style": "plain"
+},
+{
+"name": "dino2_stego_c_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9514,
+"style": "plain"
+},
+{
+"name": "dino2_stego_c_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9521,
+"style": "plain"
+},
+{
+"name": "dino2_stego_d_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Stegosaurus seen from the side, walking on four elephant-like legs, a tiny toothless turtle-like head on a short neck held near the ground, tall triangular back plates in two rows, spiked tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9528,
+"style": "plain"
+},
+{
+"name": "dino2_stego_d_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Stegosaurus seen from the side, walking on four elephant-like legs, a tiny toothless turtle-like head on a short neck held near the ground, tall triangular back plates in two rows, spiked tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9535,
+"style": "plain"
+},
+{
+"name": "dino2_stego_d_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Stegosaurus seen from the side, walking on four elephant-like legs, a tiny toothless turtle-like head on a short neck held near the ground, tall triangular back plates in two rows, spiked tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9542,
+"style": "plain"
+},
+{
+"name": "dino2_stego_d_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Stegosaurus seen from the side, walking on four elephant-like legs, a tiny toothless turtle-like head on a short neck held near the ground, tall triangular back plates in two rows, spiked tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9549,
+"style": "plain"
+},
+{
+"name": "dino2_anky_c_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus, a very low and wide four-legged armored dinosaur shaped like a giant tortoise or an armored tank, belly close to the ground, short thick legs, its whole back covered with flat bony plates and short spikes, a small blunt beaked head with no big teeth, a long tail ending in a large round bone club, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9556,
+"style": "plain"
+},
+{
+"name": "dino2_anky_c_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus, a very low and wide four-legged armored dinosaur shaped like a giant tortoise or an armored tank, belly close to the ground, short thick legs, its whole back covered with flat bony plates and short spikes, a small blunt beaked head with no big teeth, a long tail ending in a large round bone club, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9563,
+"style": "plain"
+},
+{
+"name": "dino2_anky_c_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus, a very low and wide four-legged armored dinosaur shaped like a giant tortoise or an armored tank, belly close to the ground, short thick legs, its whole back covered with flat bony plates and short spikes, a small blunt beaked head with no big teeth, a long tail ending in a large round bone club, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9570,
+"style": "plain"
+},
+{
+"name": "dino2_anky_c_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to an Ankylosaurus, a very low and wide four-legged armored dinosaur shaped like a giant tortoise or an armored tank, belly close to the ground, short thick legs, its whole back covered with flat bony plates and short spikes, a small blunt beaked head with no big teeth, a long tail ending in a large round bone club, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9577,
+"style": "plain"
+},
+{
+"name": "dino2_anky_d_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Ankylosaurus seen from the side, low flat armored body like a giant armadillo, four short stubby legs, small wide head with a beak, a heavy round club of bone at the end of the tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9584,
+"style": "plain"
+},
+{
+"name": "dino2_anky_d_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Ankylosaurus seen from the side, low flat armored body like a giant armadillo, four short stubby legs, small wide head with a beak, a heavy round club of bone at the end of the tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9591,
+"style": "plain"
+},
+{
+"name": "dino2_anky_d_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Ankylosaurus seen from the side, low flat armored body like a giant armadillo, four short stubby legs, small wide head with a beak, a heavy round club of bone at the end of the tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9598,
+"style": "plain"
+},
+{
+"name": "dino2_anky_d_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Ankylosaurus seen from the side, low flat armored body like a giant armadillo, four short stubby legs, small wide head with a beak, a heavy round club of bone at the end of the tail, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9605,
+"style": "plain"
+},
+{
+"name": "dino2_trike_c_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Triceratops seen from the side, walking on four thick elephant-like legs, a huge head with a big round bony frill, two long horns above the eyes and a short nose horn, a parrot-like beak, no sharp teeth, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9612,
+"style": "plain"
+},
+{
+"name": "dino2_trike_c_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Triceratops seen from the side, walking on four thick elephant-like legs, a huge head with a big round bony frill, two long horns above the eyes and a short nose horn, a parrot-like beak, no sharp teeth, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9619,
+"style": "plain"
+},
+{
+"name": "dino2_trike_c_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Triceratops seen from the side, walking on four thick elephant-like legs, a huge head with a big round bony frill, two long horns above the eyes and a short nose horn, a parrot-like beak, no sharp teeth, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9626,
+"style": "plain"
+},
+{
+"name": "dino2_trike_c_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Triceratops seen from the side, walking on four thick elephant-like legs, a huge head with a big round bony frill, two long horns above the eyes and a short nose horn, a parrot-like beak, no sharp teeth, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9633,
+"style": "plain"
+},
+{
+"name": "dino2_brachio_c_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched straight up high above the roof of the house, a small head at the top, front legs longer than the back legs, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9640,
+"style": "plain"
+},
+{
+"name": "dino2_brachio_c_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched straight up high above the roof of the house, a small head at the top, front legs longer than the back legs, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9647,
+"style": "plain"
+},
+{
+"name": "dino2_brachio_c_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched straight up high above the roof of the house, a small head at the top, front legs longer than the back legs, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9654,
+"style": "plain"
+},
+{
+"name": "dino2_brachio_c_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched straight up high above the roof of the house, a small head at the top, front legs longer than the back legs, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9661,
+"style": "plain"
+},
+{
+"name": "dino2_raptor_c_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a small Velociraptor the size of a turkey, a bird-like dinosaur covered in brown and tan feathers, feathered arms like little wings, a long stiff feathered tail, standing on two thin legs on the grass, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9668,
+"style": "plain"
+},
+{
+"name": "dino2_raptor_c_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a small Velociraptor the size of a turkey, a bird-like dinosaur covered in brown and tan feathers, feathered arms like little wings, a long stiff feathered tail, standing on two thin legs on the grass, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9675,
+"style": "plain"
+},
+{
+"name": "dino2_raptor_c_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a small Velociraptor the size of a turkey, a bird-like dinosaur covered in brown and tan feathers, feathered arms like little wings, a long stiff feathered tail, standing on two thin legs on the grass, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9682,
+"style": "plain"
+},
+{
+"name": "dino2_raptor_c_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, rich saturated colors, warm late-afternoon light, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a small Velociraptor the size of a turkey, a bird-like dinosaur covered in brown and tan feathers, feathered arms like little wings, a long stiff feathered tail, standing on two thin legs on the grass, the whole animal visible. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9689,
+"style": "plain"
+}
+]
+}
