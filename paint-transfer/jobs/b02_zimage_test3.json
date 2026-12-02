@@ -1,0 +1,13 @@
+[
+{
+"out": "zimage/dino5_anky_f.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled auburn hair in a blue dress and white apron standing on a backyard lawn beside a white picket fence next to a huge prehistoric armored reptile as big as a car, built like a giant armadillo or a low armored tank: a long wide flat body close to the ground on four short bowed legs, a small flat triangular lizard head with a short beak and two tiny backward-pointing spikes at the back corners of the head, no horns on the nose, no frill, no neck shield, its broad back covered with rows of flat oval bony plates and short spikes along its sides, a long stiff tail ending in a heavy round bony club like a sledgehammer, the whole animal seen from the side. Natural hands, every person has exactly two arms and two hands. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 9900,
+"model": "zimage",
+"steps": 9,
+"n": 4,
+"refine": 0.35
+}
+]
