@@ -1,0 +1,708 @@
+{
+"jobs": [
+{
+"name": "p13_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. close-up of one giant bare footprint pressed into fresh white snow, the footprint has exactly five big toes, a wooden yardstick lying flat beside it for measuring, a man's gloved hand holding the end of the yardstick, morning light Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8900,
+"style": "plain"
+},
+{
+"name": "p13_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. close-up of one giant bare footprint pressed into fresh white snow, the footprint has exactly five big toes, a wooden yardstick lying flat beside it for measuring, a man's gloved hand holding the end of the yardstick, morning light Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8918,
+"style": "plain"
+},
+{
+"name": "p13_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. close-up of one giant bare footprint pressed into fresh white snow, the footprint has exactly five big toes, a wooden yardstick lying flat beside it for measuring, a man's gloved hand holding the end of the yardstick, morning light Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8936,
+"style": "plain"
+},
+{
+"name": "p13_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. close-up of one giant bare footprint pressed into fresh white snow, the footprint has exactly five big toes, a wooden yardstick lying flat beside it for measuring, a man's gloved hand holding the end of the yardstick, morning light Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8954,
+"style": "plain"
+},
+{
+"name": "p15_s6_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man with short brown hair in a red plaid flannel shirt at an open back door smiling up at a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people who is sneezing happily, a steaming coffee cup in the man's hand, the Bigfoot towers over the man Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8904,
+"style": "dark"
+},
+{
+"name": "p15_s6_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man with short brown hair in a red plaid flannel shirt at an open back door smiling up at a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people who is sneezing happily, a steaming coffee cup in the man's hand, the Bigfoot towers over the man Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8922,
+"style": "dark"
+},
+{
+"name": "p15_s6_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man with short brown hair in a red plaid flannel shirt at an open back door smiling up at a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people who is sneezing happily, a steaming coffee cup in the man's hand, the Bigfoot towers over the man Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8940,
+"style": "dark"
+},
+{
+"name": "p15_s6_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man with short brown hair in a red plaid flannel shirt at an open back door smiling up at a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people who is sneezing happily, a steaming coffee cup in the man's hand, the Bigfoot towers over the man Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8958,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the end of a long 1950s family dinner table wearing a big white bib, a housewife with curled brown hair in a blue shirtwaist dress and white apron passing him a bowl of mashed potatoes, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress at the table, a roast chicken, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8908,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the end of a long 1950s family dinner table wearing a big white bib, a housewife with curled brown hair in a blue shirtwaist dress and white apron passing him a bowl of mashed potatoes, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress at the table, a roast chicken, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8926,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the end of a long 1950s family dinner table wearing a big white bib, a housewife with curled brown hair in a blue shirtwaist dress and white apron passing him a bowl of mashed potatoes, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress at the table, a roast chicken, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8944,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the end of a long 1950s family dinner table wearing a big white bib, a housewife with curled brown hair in a blue shirtwaist dress and white apron passing him a bowl of mashed potatoes, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress at the table, a roast chicken, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8962,
+"style": "dark"
+},
+{
+"name": "p36_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on an upturned washtub in a backyard while a housewife with curled brown hair in a blue shirtwaist dress and white apron brushes burrs out of his fur with a big brush, a girl with brown braids in a pink gingham dress holding a comb, tufts of shed brown fur on the grass, the Bigfoot smiling with mouth closed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8912,
+"style": "dark"
+},
+{
+"name": "p36_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on an upturned washtub in a backyard while a housewife with curled brown hair in a blue shirtwaist dress and white apron brushes burrs out of his fur with a big brush, a girl with brown braids in a pink gingham dress holding a comb, tufts of shed brown fur on the grass, the Bigfoot smiling with mouth closed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8930,
+"style": "dark"
+},
+{
+"name": "p36_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on an upturned washtub in a backyard while a housewife with curled brown hair in a blue shirtwaist dress and white apron brushes burrs out of his fur with a big brush, a girl with brown braids in a pink gingham dress holding a comb, tufts of shed brown fur on the grass, the Bigfoot smiling with mouth closed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8948,
+"style": "dark"
+},
+{
+"name": "p36_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on an upturned washtub in a backyard while a housewife with curled brown hair in a blue shirtwaist dress and white apron brushes burrs out of his fur with a big brush, a girl with brown braids in a pink gingham dress holding a comb, tufts of shed brown fur on the grass, the Bigfoot smiling with mouth closed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8966,
+"style": "dark"
+},
+{
+"name": "p40_s6_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting in a big armchair smiling and eating from a bowl of red cherries, a girl with brown braids in a pink gingham dress holding the bowl, every hand belongs to someone Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8916,
+"style": "dark"
+},
+{
+"name": "p40_s6_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting in a big armchair smiling and eating from a bowl of red cherries, a girl with brown braids in a pink gingham dress holding the bowl, every hand belongs to someone Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8934,
+"style": "dark"
+},
+{
+"name": "p40_s6_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting in a big armchair smiling and eating from a bowl of red cherries, a girl with brown braids in a pink gingham dress holding the bowl, every hand belongs to someone Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8952,
+"style": "dark"
+},
+{
+"name": "p40_s6_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting in a big armchair smiling and eating from a bowl of red cherries, a girl with brown braids in a pink gingham dress holding the bowl, every hand belongs to someone Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8970,
+"style": "dark"
+},
+{
+"name": "p45_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people riding in the back of a 1950s wood-paneled station wagon with his head out of the window, a man with short brown hair in a red plaid flannel shirt driving along a narrow dirt country road past a pasture full of black and white cows Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8920,
+"style": "plain"
+},
+{
+"name": "p45_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people riding in the back of a 1950s wood-paneled station wagon with his head out of the window, a man with short brown hair in a red plaid flannel shirt driving along a narrow dirt country road past a pasture full of black and white cows Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8938,
+"style": "plain"
+},
+{
+"name": "p45_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people riding in the back of a 1950s wood-paneled station wagon with his head out of the window, a man with short brown hair in a red plaid flannel shirt driving along a narrow dirt country road past a pasture full of black and white cows Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8956,
+"style": "plain"
+},
+{
+"name": "p45_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people riding in the back of a 1950s wood-paneled station wagon with his head out of the window, a man with short brown hair in a red plaid flannel shirt driving along a narrow dirt country road past a pasture full of black and white cows Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8974,
+"style": "plain"
+},
+{
+"name": "p46_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing in front of a tall full-length mirror in a 1950s bedroom, the mirror reflection shows the same disguised Bigfoot in trench coat, hat and dark sunglasses, a housewife with curled brown hair in a blue shirtwaist dress and white apron beside him nodding Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8924,
+"style": "dark"
+},
+{
+"name": "p46_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing in front of a tall full-length mirror in a 1950s bedroom, the mirror reflection shows the same disguised Bigfoot in trench coat, hat and dark sunglasses, a housewife with curled brown hair in a blue shirtwaist dress and white apron beside him nodding Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8942,
+"style": "dark"
+},
+{
+"name": "p46_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing in front of a tall full-length mirror in a 1950s bedroom, the mirror reflection shows the same disguised Bigfoot in trench coat, hat and dark sunglasses, a housewife with curled brown hair in a blue shirtwaist dress and white apron beside him nodding Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8960,
+"style": "dark"
+},
+{
+"name": "p46_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing in front of a tall full-length mirror in a 1950s bedroom, the mirror reflection shows the same disguised Bigfoot in trench coat, hat and dark sunglasses, a housewife with curled brown hair in a blue shirtwaist dress and white apron beside him nodding Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8978,
+"style": "dark"
+},
+{
+"name": "p47_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s hardware store, a man with short brown hair in a red plaid flannel shirt paying money to a clerk at the wooden counter, a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing right behind the father nodding, shelves of tools and paint cans Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8928,
+"style": "dark"
+},
+{
+"name": "p47_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s hardware store, a man with short brown hair in a red plaid flannel shirt paying money to a clerk at the wooden counter, a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing right behind the father nodding, shelves of tools and paint cans Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8946,
+"style": "dark"
+},
+{
+"name": "p47_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s hardware store, a man with short brown hair in a red plaid flannel shirt paying money to a clerk at the wooden counter, a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing right behind the father nodding, shelves of tools and paint cans Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8964,
+"style": "dark"
+},
+{
+"name": "p47_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s hardware store, a man with short brown hair in a red plaid flannel shirt paying money to a clerk at the wooden counter, a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing standing right behind the father nodding, shelves of tools and paint cans Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8982,
+"style": "dark"
+},
+{
+"name": "p47_s6_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing lifting a whole red child's wagon full of tools up into the open tailgate of a 1950s wood-paneled station wagon parked outside a small-town hardware store, a man with short brown hair in a red plaid flannel shirt watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8932,
+"style": "plain"
+},
+{
+"name": "p47_s6_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing lifting a whole red child's wagon full of tools up into the open tailgate of a 1950s wood-paneled station wagon parked outside a small-town hardware store, a man with short brown hair in a red plaid flannel shirt watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8950,
+"style": "plain"
+},
+{
+"name": "p47_s6_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing lifting a whole red child's wagon full of tools up into the open tailgate of a 1950s wood-paneled station wagon parked outside a small-town hardware store, a man with short brown hair in a red plaid flannel shirt watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8968,
+"style": "plain"
+},
+{
+"name": "p47_s6_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge eight-foot shaggy brown Bigfoot disguised as Uncle Walter in a long tan trench coat, a wide-brimmed hat, round black sunglasses and a knitted scarf, his hairy face still showing lifting a whole red child's wagon full of tools up into the open tailgate of a 1950s wood-paneled station wagon parked outside a small-town hardware store, a man with short brown hair in a red plaid flannel shirt watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8986,
+"style": "plain"
+},
+{
+"name": "p49_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s barbershop, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor beside an empty red barber chair, Gus the barber, a small bald man with a mustache in a white barber's jacket standing up on the barber chair seat holding scissors and a comb to trim the top of the Bigfoot's head Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8936,
+"style": "dark"
+},
+{
+"name": "p49_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s barbershop, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor beside an empty red barber chair, Gus the barber, a small bald man with a mustache in a white barber's jacket standing up on the barber chair seat holding scissors and a comb to trim the top of the Bigfoot's head Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8954,
+"style": "dark"
+},
+{
+"name": "p49_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s barbershop, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor beside an empty red barber chair, Gus the barber, a small bald man with a mustache in a white barber's jacket standing up on the barber chair seat holding scissors and a comb to trim the top of the Bigfoot's head Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8972,
+"style": "dark"
+},
+{
+"name": "p49_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. inside a 1950s barbershop, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor beside an empty red barber chair, Gus the barber, a small bald man with a mustache in a white barber's jacket standing up on the barber chair seat holding scissors and a comb to trim the top of the Bigfoot's head Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8990,
+"style": "dark"
+},
+{
+"name": "p51_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people holding a boxy 1950s camera and photographing a trail of giant five-toed footprints in the mud at the edge of the woods, a surprised newspaper photographer in a fedora beside him Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8940,
+"style": "plain"
+},
+{
+"name": "p51_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people holding a boxy 1950s camera and photographing a trail of giant five-toed footprints in the mud at the edge of the woods, a surprised newspaper photographer in a fedora beside him Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8958,
+"style": "plain"
+},
+{
+"name": "p51_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people holding a boxy 1950s camera and photographing a trail of giant five-toed footprints in the mud at the edge of the woods, a surprised newspaper photographer in a fedora beside him Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8976,
+"style": "plain"
+},
+{
+"name": "p51_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people holding a boxy 1950s camera and photographing a trail of giant five-toed footprints in the mud at the edge of the woods, a surprised newspaper photographer in a fedora beside him Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8994,
+"style": "plain"
+},
+{
+"name": "p54_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people in a 1950s kitchen handing a can of soup from a brown paper grocery bag to a housewife with curled brown hair in a blue shirtwaist dress and white apron who puts it on a shelf, more grocery bags on the counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8944,
+"style": "dark"
+},
+{
+"name": "p54_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people in a 1950s kitchen handing a can of soup from a brown paper grocery bag to a housewife with curled brown hair in a blue shirtwaist dress and white apron who puts it on a shelf, more grocery bags on the counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8962,
+"style": "dark"
+},
+{
+"name": "p54_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people in a 1950s kitchen handing a can of soup from a brown paper grocery bag to a housewife with curled brown hair in a blue shirtwaist dress and white apron who puts it on a shelf, more grocery bags on the counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8980,
+"style": "dark"
+},
+{
+"name": "p54_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people in a 1950s kitchen handing a can of soup from a brown paper grocery bag to a housewife with curled brown hair in a blue shirtwaist dress and white apron who puts it on a shelf, more grocery bags on the counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8998,
+"style": "dark"
+},
+{
+"name": "p63_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people knocking on the trunk of a huge oak tree with his big hairy knuckles, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt watching with planks of lumber at their feet, summer Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8948,
+"style": "plain"
+},
+{
+"name": "p63_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people knocking on the trunk of a huge oak tree with his big hairy knuckles, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt watching with planks of lumber at their feet, summer Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8966,
+"style": "plain"
+},
+{
+"name": "p63_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people knocking on the trunk of a huge oak tree with his big hairy knuckles, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt watching with planks of lumber at their feet, summer Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8984,
+"style": "plain"
+},
+{
+"name": "p63_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people knocking on the trunk of a huge oak tree with his big hairy knuckles, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt watching with planks of lumber at their feet, summer Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9002,
+"style": "plain"
+},
+{
+"name": "p65_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting by a campfire at night holding a very long thin stick with a golden marshmallow on the end held high above the flames, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress roasting marshmallows on long sticks too Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8952,
+"style": "dark"
+},
+{
+"name": "p65_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting by a campfire at night holding a very long thin stick with a golden marshmallow on the end held high above the flames, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress roasting marshmallows on long sticks too Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8970,
+"style": "dark"
+},
+{
+"name": "p65_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting by a campfire at night holding a very long thin stick with a golden marshmallow on the end held high above the flames, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress roasting marshmallows on long sticks too Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8988,
+"style": "dark"
+},
+{
+"name": "p65_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting by a campfire at night holding a very long thin stick with a golden marshmallow on the end held high above the flames, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress roasting marshmallows on long sticks too Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9006,
+"style": "dark"
+},
+{
+"name": "p67_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people wearing a red knitted scarf carrying a big Christmas tree on his shoulder through snowy pine woods toward a lit-up 1950s house, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt walking beside him, evening Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8956,
+"style": "dark"
+},
+{
+"name": "p67_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people wearing a red knitted scarf carrying a big Christmas tree on his shoulder through snowy pine woods toward a lit-up 1950s house, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt walking beside him, evening Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8974,
+"style": "dark"
+},
+{
+"name": "p67_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people wearing a red knitted scarf carrying a big Christmas tree on his shoulder through snowy pine woods toward a lit-up 1950s house, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt walking beside him, evening Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8992,
+"style": "dark"
+},
+{
+"name": "p67_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people wearing a red knitted scarf carrying a big Christmas tree on his shoulder through snowy pine woods toward a lit-up 1950s house, a man with short brown hair in a red plaid flannel shirt and a freckled boy in a striped t-shirt walking beside him, evening Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 9010,
+"style": "dark"
+},
+{
+"name": "p69_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a long Thanksgiving dinner table with twelve people seated around it, a roast turkey in the center, and a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the head of the table, smiling, holding a pumpkin pie, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8960,
+"style": "dark"
+},
+{
+"name": "p69_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a long Thanksgiving dinner table with twelve people seated around it, a roast turkey in the center, and a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the head of the table, smiling, holding a pumpkin pie, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8978,
+"style": "dark"
+},
+{
+"name": "p69_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a long Thanksgiving dinner table with twelve people seated around it, a roast turkey in the center, and a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the head of the table, smiling, holding a pumpkin pie, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8996,
+"style": "dark"
+},
+{
+"name": "p69_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a long Thanksgiving dinner table with twelve people seated around it, a roast turkey in the center, and a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the floor at the head of the table, smiling, holding a pumpkin pie, warm lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9014,
+"style": "dark"
+},
+{
+"name": "p70_s6_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing in a 1950s living room reaching up to place a gold star on the very top of a tall decorated Christmas tree without a ladder, his head higher than the tree, the family watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8964,
+"style": "dark"
+},
+{
+"name": "p70_s6_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing in a 1950s living room reaching up to place a gold star on the very top of a tall decorated Christmas tree without a ladder, his head higher than the tree, the family watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8982,
+"style": "dark"
+},
+{
+"name": "p70_s6_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing in a 1950s living room reaching up to place a gold star on the very top of a tall decorated Christmas tree without a ladder, his head higher than the tree, the family watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9000,
+"style": "dark"
+},
+{
+"name": "p70_s6_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing in a 1950s living room reaching up to place a gold star on the very top of a tall decorated Christmas tree without a ladder, his head higher than the tree, the family watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9018,
+"style": "dark"
+},
+{
+"name": "p71_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the living-room floor swaying and humming with a tear on his cheek, a big chocolate layer cake with lit candles in front of him, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress around him singing with open mouths Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8968,
+"style": "dark"
+},
+{
+"name": "p71_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the living-room floor swaying and humming with a tear on his cheek, a big chocolate layer cake with lit candles in front of him, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress around him singing with open mouths Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8986,
+"style": "dark"
+},
+{
+"name": "p71_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the living-room floor swaying and humming with a tear on his cheek, a big chocolate layer cake with lit candles in front of him, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress around him singing with open mouths Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9004,
+"style": "dark"
+},
+{
+"name": "p71_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting on the living-room floor swaying and humming with a tear on his cheek, a big chocolate layer cake with lit candles in front of him, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress around him singing with open mouths Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9022,
+"style": "dark"
+},
+{
+"name": "p72_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family posing for a portrait in a backyard, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing tall in the back, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress sitting on a wooden bench in front, a photographer with a tripod camera Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8972,
+"style": "plain"
+},
+{
+"name": "p72_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family posing for a portrait in a backyard, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing tall in the back, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress sitting on a wooden bench in front, a photographer with a tripod camera Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8990,
+"style": "plain"
+},
+{
+"name": "p72_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family posing for a portrait in a backyard, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing tall in the back, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress sitting on a wooden bench in front, a photographer with a tripod camera Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9008,
+"style": "plain"
+},
+{
+"name": "p72_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family posing for a portrait in a backyard, a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people standing tall in the back, a housewife with curled brown hair in a blue shirtwaist dress and white apron, a man with short brown hair in a red plaid flannel shirt, a freckled boy in a striped t-shirt and a girl with brown braids in a pink gingham dress sitting on a wooden bench in front, a photographer with a tripod camera Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9026,
+"style": "plain"
+},
+{
+"name": "p72_s6_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a silver picture frame on the center of a 1950s mantelpiece, the framed photograph shows a family of four sitting on a bench with a huge shaggy brown Bigfoot standing behind them, a clock and candlesticks beside the frame Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8976,
+"style": "dark"
+},
+{
+"name": "p72_s6_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a silver picture frame on the center of a 1950s mantelpiece, the framed photograph shows a family of four sitting on a bench with a huge shaggy brown Bigfoot standing behind them, a clock and candlesticks beside the frame Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8994,
+"style": "dark"
+},
+{
+"name": "p72_s6_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a silver picture frame on the center of a 1950s mantelpiece, the framed photograph shows a family of four sitting on a bench with a huge shaggy brown Bigfoot standing behind them, a clock and candlesticks beside the frame Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9012,
+"style": "dark"
+},
+{
+"name": "p72_s6_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a silver picture frame on the center of a 1950s mantelpiece, the framed photograph shows a family of four sitting on a bench with a huge shaggy brown Bigfoot standing behind them, a clock and candlesticks beside the frame Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9030,
+"style": "dark"
+},
+{
+"name": "p75_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting at a kitchen table holding a flat carpenter's pencil, drawing a very large picture of a big wrapped present box with a ribbon bow on a big sheet of plain paper Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8980,
+"style": "dark"
+},
+{
+"name": "p75_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting at a kitchen table holding a flat carpenter's pencil, drawing a very large picture of a big wrapped present box with a ribbon bow on a big sheet of plain paper Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8998,
+"style": "dark"
+},
+{
+"name": "p75_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting at a kitchen table holding a flat carpenter's pencil, drawing a very large picture of a big wrapped present box with a ribbon bow on a big sheet of plain paper Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9016,
+"style": "dark"
+},
+{
+"name": "p75_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people sitting at a kitchen table holding a flat carpenter's pencil, drawing a very large picture of a big wrapped present box with a ribbon bow on a big sheet of plain paper Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9034,
+"style": "dark"
+},
+{
+"name": "p76_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people carrying a gigantic orange pumpkin on his back with both arms reaching back to hold it, walking along a country road toward a county fair with tents and a Ferris wheel, a man with short brown hair in a red plaid flannel shirt walking beside him, an empty pickup truck behind Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8984,
+"style": "plain"
+},
+{
+"name": "p76_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people carrying a gigantic orange pumpkin on his back with both arms reaching back to hold it, walking along a country road toward a county fair with tents and a Ferris wheel, a man with short brown hair in a red plaid flannel shirt walking beside him, an empty pickup truck behind Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9002,
+"style": "plain"
+},
+{
+"name": "p76_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people carrying a gigantic orange pumpkin on his back with both arms reaching back to hold it, walking along a country road toward a county fair with tents and a Ferris wheel, a man with short brown hair in a red plaid flannel shirt walking beside him, an empty pickup truck behind Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9020,
+"style": "plain"
+},
+{
+"name": "p76_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge friendly shaggy brown Bigfoot, eight feet tall, much taller than the people carrying a gigantic orange pumpkin on his back with both arms reaching back to hold it, walking along a country road toward a county fair with tents and a Ferris wheel, a man with short brown hair in a red plaid flannel shirt walking beside him, an empty pickup truck behind Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 9038,
+"style": "plain"
+}
+]
+}

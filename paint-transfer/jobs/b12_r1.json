@@ -1,0 +1,36 @@
+{
+"jobs": [
+{
+"name": "p66_s1_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with clear eyeglasses in a gray cardigan and bow tie directing a family posing for a photograph in a living room: a smiling man with horn-rimmed glasses in a navy cardigan and necktie and a cheerful housewife in a red shirtwaist dress and white apron standing at the back, a freckled boy in a green striped t-shirt and a little girl with a blonde ponytail in a pink dress in front, a small beagle dog sitting at the very front, a G-man federal agent in a belted tan trench coat, gray fedora and dark sunglasses standing stiffly at the end of the row Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 12000,
+"style": "dark"
+},
+{
+"name": "p66_s1_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with clear eyeglasses in a gray cardigan and bow tie directing a family posing for a photograph in a living room: a smiling man with horn-rimmed glasses in a navy cardigan and necktie and a cheerful housewife in a red shirtwaist dress and white apron standing at the back, a freckled boy in a green striped t-shirt and a little girl with a blonde ponytail in a pink dress in front, a small beagle dog sitting at the very front, a G-man federal agent in a belted tan trench coat, gray fedora and dark sunglasses standing stiffly at the end of the row Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 12018,
+"style": "dark"
+},
+{
+"name": "p66_s1_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with clear eyeglasses in a gray cardigan and bow tie directing a family posing for a photograph in a living room: a smiling man with horn-rimmed glasses in a navy cardigan and necktie and a cheerful housewife in a red shirtwaist dress and white apron standing at the back, a freckled boy in a green striped t-shirt and a little girl with a blonde ponytail in a pink dress in front, a small beagle dog sitting at the very front, a G-man federal agent in a belted tan trench coat, gray fedora and dark sunglasses standing stiffly at the end of the row Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 12036,
+"style": "dark"
+},
+{
+"name": "p66_s1_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with clear eyeglasses in a gray cardigan and bow tie directing a family posing for a photograph in a living room: a smiling man with horn-rimmed glasses in a navy cardigan and necktie and a cheerful housewife in a red shirtwaist dress and white apron standing at the back, a freckled boy in a green striped t-shirt and a little girl with a blonde ponytail in a pink dress in front, a small beagle dog sitting at the very front, a G-man federal agent in a belted tan trench coat, gray fedora and dark sunglasses standing stiffly at the end of the row Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 12054,
+"style": "dark"
+}
+]
+}

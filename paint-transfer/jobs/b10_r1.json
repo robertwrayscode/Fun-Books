@@ -1,0 +1,420 @@
+{
+"jobs": [
+{
+"name": "p24_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a little girl's feet and lower legs in white ankle socks and black Mary Jane shoes standing on a wooden floor, her right foot slid behind her left foot with the toe pointed, the hem of a blue gingham skirt above Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10000,
+"style": "dark"
+},
+{
+"name": "p24_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a little girl's feet and lower legs in white ankle socks and black Mary Jane shoes standing on a wooden floor, her right foot slid behind her left foot with the toe pointed, the hem of a blue gingham skirt above Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10018,
+"style": "dark"
+},
+{
+"name": "p24_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a little girl's feet and lower legs in white ankle socks and black Mary Jane shoes standing on a wooden floor, her right foot slid behind her left foot with the toe pointed, the hem of a blue gingham skirt above Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10036,
+"style": "dark"
+},
+{
+"name": "p24_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a little girl's feet and lower legs in white ankle socks and black Mary Jane shoes standing on a wooden floor, her right foot slid behind her left foot with the toe pointed, the hem of a blue gingham skirt above Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10054,
+"style": "dark"
+},
+{
+"name": "p28_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a shimmering bright green gelatin ring mold with fruit inside, under the clear glass dome lid of a round cake carrier on a kitchen counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10004,
+"style": "dark"
+},
+{
+"name": "p28_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a shimmering bright green gelatin ring mold with fruit inside, under the clear glass dome lid of a round cake carrier on a kitchen counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10022,
+"style": "dark"
+},
+{
+"name": "p28_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a shimmering bright green gelatin ring mold with fruit inside, under the clear glass dome lid of a round cake carrier on a kitchen counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10040,
+"style": "dark"
+},
+{
+"name": "p28_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a shimmering bright green gelatin ring mold with fruit inside, under the clear glass dome lid of a round cake carrier on a kitchen counter Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10058,
+"style": "dark"
+},
+{
+"name": "p29_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. the time-traveling 1950s family at a long medieval banquet table in a stone castle hall lit by torches, a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron politely using napkins beside a knight in armor and a lady in a long gown, roast meats on platters, a red velvet sofa time machine with brass dials, levers and a big brass clock on its back parked in the corner of the hall Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10008,
+"style": "dark"
+},
+{
+"name": "p29_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. the time-traveling 1950s family at a long medieval banquet table in a stone castle hall lit by torches, a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron politely using napkins beside a knight in armor and a lady in a long gown, roast meats on platters, a red velvet sofa time machine with brass dials, levers and a big brass clock on its back parked in the corner of the hall Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10026,
+"style": "dark"
+},
+{
+"name": "p29_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. the time-traveling 1950s family at a long medieval banquet table in a stone castle hall lit by torches, a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron politely using napkins beside a knight in armor and a lady in a long gown, roast meats on platters, a red velvet sofa time machine with brass dials, levers and a big brass clock on its back parked in the corner of the hall Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10044,
+"style": "dark"
+},
+{
+"name": "p29_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. the time-traveling 1950s family at a long medieval banquet table in a stone castle hall lit by torches, a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron politely using napkins beside a knight in armor and a lady in a long gown, roast meats on platters, a red velvet sofa time machine with brass dials, levers and a big brass clock on its back parked in the corner of the hall Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10062,
+"style": "dark"
+},
+{
+"name": "p32_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a lady's hand holding a delicate flowered china teacup by its handle between thumb and forefinger, natural relaxed fingers, a saucer below, Victorian parlor lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10012,
+"style": "dark"
+},
+{
+"name": "p32_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a lady's hand holding a delicate flowered china teacup by its handle between thumb and forefinger, natural relaxed fingers, a saucer below, Victorian parlor lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10030,
+"style": "dark"
+},
+{
+"name": "p32_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a lady's hand holding a delicate flowered china teacup by its handle between thumb and forefinger, natural relaxed fingers, a saucer below, Victorian parlor lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10048,
+"style": "dark"
+},
+{
+"name": "p32_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. close-up of a lady's hand holding a delicate flowered china teacup by its handle between thumb and forefinger, natural relaxed fingers, a saucer below, Victorian parlor lamplight Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10066,
+"style": "dark"
+},
+{
+"name": "p34_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with round spectacles in a white lab coat sitting by a campfire in a cave, smiling and gently patting his stomach over his lab coat with one flat hand, a caveman offering a big roasted leg of meat, a woolly mammoth visible at the cave mouth Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10016,
+"style": "dark"
+},
+{
+"name": "p34_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with round spectacles in a white lab coat sitting by a campfire in a cave, smiling and gently patting his stomach over his lab coat with one flat hand, a caveman offering a big roasted leg of meat, a woolly mammoth visible at the cave mouth Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10034,
+"style": "dark"
+},
+{
+"name": "p34_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with round spectacles in a white lab coat sitting by a campfire in a cave, smiling and gently patting his stomach over his lab coat with one flat hand, a caveman offering a big roasted leg of meat, a woolly mammoth visible at the cave mouth Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10052,
+"style": "dark"
+},
+{
+"name": "p34_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a white-haired grandfather with round spectacles in a white lab coat sitting by a campfire in a cave, smiling and gently patting his stomach over his lab coat with one flat hand, a caveman offering a big roasted leg of meat, a woolly mammoth visible at the cave mouth Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10070,
+"style": "dark"
+},
+{
+"name": "p38_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot draping a long white bedsheet over his left shoulder so one end hangs to his ankle in front, in front of a full-length mirror in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10020,
+"style": "dark"
+},
+{
+"name": "p38_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot draping a long white bedsheet over his left shoulder so one end hangs to his ankle in front, in front of a full-length mirror in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10038,
+"style": "dark"
+},
+{
+"name": "p38_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot draping a long white bedsheet over his left shoulder so one end hangs to his ankle in front, in front of a full-length mirror in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10056,
+"style": "dark"
+},
+{
+"name": "p38_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot draping a long white bedsheet over his left shoulder so one end hangs to his ankle in front, in front of a full-length mirror in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10074,
+"style": "dark"
+},
+{
+"name": "p38_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot wrapping a long white bedsheet under his right arm and around his back like a toga, concentrating, in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10024,
+"style": "dark"
+},
+{
+"name": "p38_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot wrapping a long white bedsheet under his right arm and around his back like a toga, concentrating, in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10042,
+"style": "dark"
+},
+{
+"name": "p38_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot wrapping a long white bedsheet under his right arm and around his back like a toga, concentrating, in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10060,
+"style": "dark"
+},
+{
+"name": "p38_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling 1950s man with neat brown hair wearing only a plain white knee-length cotton tunic, barefoot wrapping a long white bedsheet under his right arm and around his back like a toga, concentrating, in a 1950s bedroom Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10078,
+"style": "dark"
+},
+{
+"name": "p45_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron chatting politely with an ancient Egyptian scribe and a Roman senator in a toga and laurel wreath beside a red velvet sofa time machine with brass dials, levers and a big brass clock on its back on golden sand, the pyramids under a sunset sky Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10028,
+"style": "dark"
+},
+{
+"name": "p45_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron chatting politely with an ancient Egyptian scribe and a Roman senator in a toga and laurel wreath beside a red velvet sofa time machine with brass dials, levers and a big brass clock on its back on golden sand, the pyramids under a sunset sky Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10046,
+"style": "dark"
+},
+{
+"name": "p45_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron chatting politely with an ancient Egyptian scribe and a Roman senator in a toga and laurel wreath beside a red velvet sofa time machine with brass dials, levers and a big brass clock on its back on golden sand, the pyramids under a sunset sky Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10064,
+"style": "dark"
+},
+{
+"name": "p45_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling man in a gray suit and bow tie and a cheerful housewife in a yellow shirtwaist dress and white apron chatting politely with an ancient Egyptian scribe and a Roman senator in a toga and laurel wreath beside a red velvet sofa time machine with brass dials, levers and a big brass clock on its back on golden sand, the pyramids under a sunset sky Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 10082,
+"style": "dark"
+},
+{
+"name": "p57_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a lumpy sofa-shaped object completely covered by a plain brown canvas tarp, with the curved arm and one carved wooden leg of a red velvet sofa just peeking out at the bottom, in a sunny meadow beside a woodpile Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10032,
+"style": "plain"
+},
+{
+"name": "p57_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a lumpy sofa-shaped object completely covered by a plain brown canvas tarp, with the curved arm and one carved wooden leg of a red velvet sofa just peeking out at the bottom, in a sunny meadow beside a woodpile Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10050,
+"style": "plain"
+},
+{
+"name": "p57_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a lumpy sofa-shaped object completely covered by a plain brown canvas tarp, with the curved arm and one carved wooden leg of a red velvet sofa just peeking out at the bottom, in a sunny meadow beside a woodpile Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10068,
+"style": "plain"
+},
+{
+"name": "p57_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a lumpy sofa-shaped object completely covered by a plain brown canvas tarp, with the curved arm and one carved wooden leg of a red velvet sofa just peeking out at the bottom, in a sunny meadow beside a woodpile Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10086,
+"style": "plain"
+},
+{
+"name": "p58_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a single white paper airplane lying on a long wooden feast table among goblets and bread loaves, close-up, candlelight, no hands Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10036,
+"style": "dark"
+},
+{
+"name": "p58_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a single white paper airplane lying on a long wooden feast table among goblets and bread loaves, close-up, candlelight, no hands Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10054,
+"style": "dark"
+},
+{
+"name": "p58_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a single white paper airplane lying on a long wooden feast table among goblets and bread loaves, close-up, candlelight, no hands Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10072,
+"style": "dark"
+},
+{
+"name": "p58_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a single white paper airplane lying on a long wooden feast table among goblets and bread loaves, close-up, candlelight, no hands Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10090,
+"style": "dark"
+},
+{
+"name": "p62_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife in a yellow shirtwaist dress and white apron polishing the shoulder of Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms with a yellow cloth, smiling, in a futuristic hallway with curved walls Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10040,
+"style": "dark"
+},
+{
+"name": "p62_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife in a yellow shirtwaist dress and white apron polishing the shoulder of Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms with a yellow cloth, smiling, in a futuristic hallway with curved walls Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10058,
+"style": "dark"
+},
+{
+"name": "p62_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife in a yellow shirtwaist dress and white apron polishing the shoulder of Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms with a yellow cloth, smiling, in a futuristic hallway with curved walls Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10076,
+"style": "dark"
+},
+{
+"name": "p62_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife in a yellow shirtwaist dress and white apron polishing the shoulder of Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms with a yellow cloth, smiling, in a futuristic hallway with curved walls Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10094,
+"style": "dark"
+},
+{
+"name": "p63_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a freckled boy in a blue sweater vest and a cheerful housewife in a yellow shirtwaist dress and white apron smiling and clapping politely at Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms who stands proudly in an apron in a gleaming white futuristic kitchen, bowing Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10044,
+"style": "dark"
+},
+{
+"name": "p63_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a freckled boy in a blue sweater vest and a cheerful housewife in a yellow shirtwaist dress and white apron smiling and clapping politely at Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms who stands proudly in an apron in a gleaming white futuristic kitchen, bowing Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10062,
+"style": "dark"
+},
+{
+"name": "p63_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a freckled boy in a blue sweater vest and a cheerful housewife in a yellow shirtwaist dress and white apron smiling and clapping politely at Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms who stands proudly in an apron in a gleaming white futuristic kitchen, bowing Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10080,
+"style": "dark"
+},
+{
+"name": "p63_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a freckled boy in a blue sweater vest and a cheerful housewife in a yellow shirtwaist dress and white apron smiling and clapping politely at Chester, a chrome robot butler with a clear glass light-bulb dome for a head with a glowing filament inside, a barrel chest and jointed chrome arms who stands proudly in an apron in a gleaming white futuristic kitchen, bowing Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10098,
+"style": "dark"
+},
+{
+"name": "p71_s2_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a smiling man in a gray suit and bow tie pushing a 1950s push reel lawn mower with a spinning cylinder of curved steel blades between two small wheels and a long wooden T-handle forward across a striped green suburban lawn in front of a white house while a friendly bearded caveman wrapped from neck to knees in a big brown fur cloak watches closely Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10048,
+"style": "plain"
+},
+{
+"name": "p71_s2_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a smiling man in a gray suit and bow tie pushing a 1950s push reel lawn mower with a spinning cylinder of curved steel blades between two small wheels and a long wooden T-handle forward across a striped green suburban lawn in front of a white house while a friendly bearded caveman wrapped from neck to knees in a big brown fur cloak watches closely Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10066,
+"style": "plain"
+},
+{
+"name": "p71_s2_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a smiling man in a gray suit and bow tie pushing a 1950s push reel lawn mower with a spinning cylinder of curved steel blades between two small wheels and a long wooden T-handle forward across a striped green suburban lawn in front of a white house while a friendly bearded caveman wrapped from neck to knees in a big brown fur cloak watches closely Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10084,
+"style": "plain"
+},
+{
+"name": "p71_s2_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a smiling man in a gray suit and bow tie pushing a 1950s push reel lawn mower with a spinning cylinder of curved steel blades between two small wheels and a long wooden T-handle forward across a striped green suburban lawn in front of a white house while a friendly bearded caveman wrapped from neck to knees in a big brown fur cloak watches closely Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 10102,
+"style": "plain"
+}
+]
+}

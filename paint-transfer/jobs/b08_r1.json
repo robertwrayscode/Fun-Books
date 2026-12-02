@@ -1,0 +1,484 @@
+{
+"jobs": [
+{
+"name": "p19_s1_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting up a green two-burner camp stove on the back steps outside the kitchen door, morning Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8800,
+"style": "plain"
+},
+{
+"name": "p19_s1_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting up a green two-burner camp stove on the back steps outside the kitchen door, morning Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8818,
+"style": "plain"
+},
+{
+"name": "p19_s1_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting up a green two-burner camp stove on the back steps outside the kitchen door, morning Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8836,
+"style": "plain"
+},
+{
+"name": "p19_s1_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting up a green two-burner camp stove on the back steps outside the kitchen door, morning Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8854,
+"style": "plain"
+},
+{
+"name": "p24_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron clamping a hand-crank can opener onto the rim of an ordinary small tin food can on the kitchen counter, squeezing the handles Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8804,
+"style": "dark"
+},
+{
+"name": "p24_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron clamping a hand-crank can opener onto the rim of an ordinary small tin food can on the kitchen counter, squeezing the handles Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8822,
+"style": "dark"
+},
+{
+"name": "p24_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron clamping a hand-crank can opener onto the rim of an ordinary small tin food can on the kitchen counter, squeezing the handles Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8840,
+"style": "dark"
+},
+{
+"name": "p24_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron clamping a hand-crank can opener onto the rim of an ordinary small tin food can on the kitchen counter, squeezing the handles Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8858,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron cooking cheerfully in a 1950s kitchen stocked with home-canned jars and tin cans on shelves, a pot steaming on a camp stove, a crater visible through the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8808,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron cooking cheerfully in a 1950s kitchen stocked with home-canned jars and tin cans on shelves, a pot steaming on a camp stove, a crater visible through the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8826,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron cooking cheerfully in a 1950s kitchen stocked with home-canned jars and tin cans on shelves, a pot steaming on a camp stove, a crater visible through the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8844,
+"style": "dark"
+},
+{
+"name": "p28_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron cooking cheerfully in a 1950s kitchen stocked with home-canned jars and tin cans on shelves, a pot steaming on a camp stove, a crater visible through the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8862,
+"style": "dark"
+},
+{
+"name": "p30_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron wearing oven mitts setting one cast-iron skillet of biscuit dough on top of a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface in the backyard Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8812,
+"style": "plain"
+},
+{
+"name": "p30_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron wearing oven mitts setting one cast-iron skillet of biscuit dough on top of a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface in the backyard Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8830,
+"style": "plain"
+},
+{
+"name": "p30_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron wearing oven mitts setting one cast-iron skillet of biscuit dough on top of a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface in the backyard Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8848,
+"style": "plain"
+},
+{
+"name": "p30_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron wearing oven mitts setting one cast-iron skillet of biscuit dough on top of a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface in the backyard Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8866,
+"style": "plain"
+},
+{
+"name": "p39_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron standing outside her house looking over the windows, each windowpane neatly criss-crossed with tape Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8816,
+"style": "plain"
+},
+{
+"name": "p39_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron standing outside her house looking over the windows, each windowpane neatly criss-crossed with tape Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8834,
+"style": "plain"
+},
+{
+"name": "p39_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron standing outside her house looking over the windows, each windowpane neatly criss-crossed with tape Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8852,
+"style": "plain"
+},
+{
+"name": "p39_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron standing outside her house looking over the windows, each windowpane neatly criss-crossed with tape Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8870,
+"style": "plain"
+},
+{
+"name": "p43_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandmother in a lavender dress and shawl ironing a shirt with an old black cast-iron sad iron with no cord, a second sad iron heating on a wood stove behind her Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8820,
+"style": "dark"
+},
+{
+"name": "p43_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandmother in a lavender dress and shawl ironing a shirt with an old black cast-iron sad iron with no cord, a second sad iron heating on a wood stove behind her Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8838,
+"style": "dark"
+},
+{
+"name": "p43_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandmother in a lavender dress and shawl ironing a shirt with an old black cast-iron sad iron with no cord, a second sad iron heating on a wood stove behind her Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8856,
+"style": "dark"
+},
+{
+"name": "p43_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandmother in a lavender dress and shawl ironing a shirt with an old black cast-iron sad iron with no cord, a second sad iron heating on a wood stove behind her Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8874,
+"style": "dark"
+},
+{
+"name": "p44_chapter_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge round meteor crater in a suburban backyard with a neat white fence around it, a man with slicked dark hair in a white shirt, brown vest and tie and a boy looking down into it, the family's white house behind, a garden hose and lawn chairs nearby Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8824,
+"style": "plain"
+},
+{
+"name": "p44_chapter_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge round meteor crater in a suburban backyard with a neat white fence around it, a man with slicked dark hair in a white shirt, brown vest and tie and a boy looking down into it, the family's white house behind, a garden hose and lawn chairs nearby Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8842,
+"style": "plain"
+},
+{
+"name": "p44_chapter_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge round meteor crater in a suburban backyard with a neat white fence around it, a man with slicked dark hair in a white shirt, brown vest and tie and a boy looking down into it, the family's white house behind, a garden hose and lawn chairs nearby Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8860,
+"style": "plain"
+},
+{
+"name": "p44_chapter_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a huge round meteor crater in a suburban backyard with a neat white fence around it, a man with slicked dark hair in a white shirt, brown vest and tie and a boy looking down into it, the family's white house behind, a garden hose and lawn chairs nearby Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 896,
+"height": 1216,
+"seed": 8878,
+"style": "plain"
+},
+{
+"name": "p45_s1_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie marking a line with stakes and string on the lawn three long paces back from the edge of a big backyard crater, well away from the rim Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8828,
+"style": "plain"
+},
+{
+"name": "p45_s1_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie marking a line with stakes and string on the lawn three long paces back from the edge of a big backyard crater, well away from the rim Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8846,
+"style": "plain"
+},
+{
+"name": "p45_s1_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie marking a line with stakes and string on the lawn three long paces back from the edge of a big backyard crater, well away from the rim Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8864,
+"style": "plain"
+},
+{
+"name": "p45_s1_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie marking a line with stakes and string on the lawn three long paces back from the edge of a big backyard crater, well away from the rim Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8882,
+"style": "plain"
+},
+{
+"name": "p47_s1_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on a doormat on the back step out of the rain Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8832,
+"style": "plain"
+},
+{
+"name": "p47_s1_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on a doormat on the back step out of the rain Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8850,
+"style": "plain"
+},
+{
+"name": "p47_s1_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on a doormat on the back step out of the rain Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8868,
+"style": "plain"
+},
+{
+"name": "p47_s1_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron setting a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on a doormat on the back step out of the rain Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8886,
+"style": "plain"
+},
+{
+"name": "p62_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie driving a 1950s sedan along a country road that curves widely around a big crater, keeping far from it, plain license plate Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8836,
+"style": "plain"
+},
+{
+"name": "p62_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie driving a 1950s sedan along a country road that curves widely around a big crater, keeping far from it, plain license plate Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8854,
+"style": "plain"
+},
+{
+"name": "p62_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie driving a 1950s sedan along a country road that curves widely around a big crater, keeping far from it, plain license plate Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8872,
+"style": "plain"
+},
+{
+"name": "p62_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a man with slicked dark hair in a white shirt, brown vest and tie driving a 1950s sedan along a country road that curves widely around a big crater, keeping far from it, plain license plate Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8890,
+"style": "plain"
+},
+{
+"name": "p64_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron admiring the white armband with a polished buckle on the arm of a Civil Defense warden in a white helmet and a white armband with a shiny buckle at her front door Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8840,
+"style": "plain"
+},
+{
+"name": "p64_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron admiring the white armband with a polished buckle on the arm of a Civil Defense warden in a white helmet and a white armband with a shiny buckle at her front door Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8858,
+"style": "plain"
+},
+{
+"name": "p64_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron admiring the white armband with a polished buckle on the arm of a Civil Defense warden in a white helmet and a white armband with a shiny buckle at her front door Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8876,
+"style": "plain"
+},
+{
+"name": "p64_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron admiring the white armband with a polished buckle on the arm of a Civil Defense warden in a white helmet and a white armband with a shiny buckle at her front door Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8894,
+"style": "plain"
+},
+{
+"name": "p70_s5_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron holding a flowered china teapot by its handle and pouring tea into a teacup at a table, gloomy grey sky at the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8844,
+"style": "dark"
+},
+{
+"name": "p70_s5_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron holding a flowered china teapot by its handle and pouring tea into a teacup at a table, gloomy grey sky at the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8862,
+"style": "dark"
+},
+{
+"name": "p70_s5_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron holding a flowered china teapot by its handle and pouring tea into a teacup at a table, gloomy grey sky at the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8880,
+"style": "dark"
+},
+{
+"name": "p70_s5_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron holding a flowered china teapot by its handle and pouring tea into a teacup at a table, gloomy grey sky at the window Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8898,
+"style": "dark"
+},
+{
+"name": "p76_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a white-haired clean-shaven grandfather in a plaid flannel shirt weighing a giant red tomato as big as a pumpkin on a bathroom scale on the porch, amazed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8848,
+"style": "plain"
+},
+{
+"name": "p76_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a white-haired clean-shaven grandfather in a plaid flannel shirt weighing a giant red tomato as big as a pumpkin on a bathroom scale on the porch, amazed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8866,
+"style": "plain"
+},
+{
+"name": "p76_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a white-haired clean-shaven grandfather in a plaid flannel shirt weighing a giant red tomato as big as a pumpkin on a bathroom scale on the porch, amazed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8884,
+"style": "plain"
+},
+{
+"name": "p76_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a white-haired clean-shaven grandfather in a plaid flannel shirt weighing a giant red tomato as big as a pumpkin on a bathroom scale on the porch, amazed Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8902,
+"style": "plain"
+},
+{
+"name": "p78_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family birthday party in the backyard, a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron, a man with slicked dark hair in a white shirt, brown vest and tie, a boy and a girl all wearing paper party hats, a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on the lawn wearing a tiny paper party hat, a cake on a table Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8852,
+"style": "plain"
+},
+{
+"name": "p78_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family birthday party in the backyard, a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron, a man with slicked dark hair in a white shirt, brown vest and tie, a boy and a girl all wearing paper party hats, a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on the lawn wearing a tiny paper party hat, a cake on a table Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8870,
+"style": "plain"
+},
+{
+"name": "p78_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family birthday party in the backyard, a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron, a man with slicked dark hair in a white shirt, brown vest and tie, a boy and a girl all wearing paper party hats, a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on the lawn wearing a tiny paper party hat, a cake on a table Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8888,
+"style": "plain"
+},
+{
+"name": "p78_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a family birthday party in the backyard, a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron, a man with slicked dark hair in a white shirt, brown vest and tie, a boy and a girl all wearing paper party hats, a round glowing orange meteorite the size of a beach ball, called Rocky, with a warm glow from cracks in its surface on the lawn wearing a tiny paper party hat, a cake on a table Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8906,
+"style": "plain"
+},
+{
+"name": "p79_s4_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron handing a lattice-top cherry pie to a smiling truck driver beside a green relief truck on her street Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8856,
+"style": "plain"
+},
+{
+"name": "p79_s4_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron handing a lattice-top cherry pie to a smiling truck driver beside a green relief truck on her street Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8874,
+"style": "plain"
+},
+{
+"name": "p79_s4_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron handing a lattice-top cherry pie to a smiling truck driver beside a green relief truck on her street Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8892,
+"style": "plain"
+},
+{
+"name": "p79_s4_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, warm afternoon daylight, rich saturated colors, full-bleed. a cheerful housewife with curled brown hair in a coral shirtwaist dress and white apron handing a lattice-top cherry pie to a smiling truck driver beside a green relief truck on her street Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 8910,
+"style": "plain"
+}
+]
+}
