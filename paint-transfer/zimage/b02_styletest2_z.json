@@ -1,0 +1,90 @@
+[
+{
+"out": "b02_styletest2_z/p20_chapter.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s kitchen back door opening onto a garden, a housewife carrying a big bowl of lettuce toward a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs on the lawn, wheelbarrows of cabbages Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 896,
+"h": 1216,
+"seed": 12000,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p38_portrait.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, in front of a red-painted garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 768,
+"h": 768,
+"seed": 12007,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p47_s3.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a gray-haired grandfather in a vest and bow tie clapping his hands and smiling at a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in the corner of a yard Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12014,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p25_s1.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a gray-haired grandfather in a vest and bow tie planting cabbage seedlings in a row in a backyard, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth watching Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12021,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p32_s3.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a teenage girl in a poodle skirt and saddle shoes holding up a head of lettuce at the edge of a swimming pool, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth swimming toward her Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12028,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p58_s1.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a teenage girl in a poodle skirt and saddle shoes walking around a backyard with a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth following behind Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12035,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p30_s4.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a ten-year-old boy in a striped t-shirt and jeans spraying water from a garden hose into a metal stock tank as a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible drinks Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12042,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+},
+{
+"out": "b02_styletest2_z/p49_s5.jpg",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a ten-year-old boy in a striped t-shirt and jeans cheering with arms up as a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible brings a long wooden pole back across a field Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"w": 1216,
+"h": 768,
+"seed": 12049,
+"model": "zimage",
+"steps": 9,
+"n": 2,
+"refine": 0.35
+}
+]
