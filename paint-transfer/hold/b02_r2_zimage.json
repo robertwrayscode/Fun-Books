@@ -1,7 +1,7 @@
 [
 {
 "name": "p15_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a backyard with a white picket fence, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a backyard with a white picket fence, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 768,
 "height": 768,
 "seed": 13000,
@@ -11,7 +11,7 @@
 },
 {
 "name": "p15_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron walking slowly across a backyard lawn toward a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs, holding a plate of lettuce No words anywhere in the image, no signature.",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron walking slowly across a backyard lawn toward a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs, holding a plate of lettuce Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13011,
@@ -21,7 +21,7 @@
 },
 {
 "name": "p15_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron standing still on a backyard lawn smiling at a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs a few yards away No words anywhere in the image, no signature.",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron standing still on a backyard lawn smiling at a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs a few yards away Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13022,
@@ -31,7 +31,7 @@
 },
 {
 "name": "p15_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a plate of lettuce on the grass in front of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs No words anywhere in the image, no signature.",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a plate of lettuce on the grass in front of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13033,
@@ -40,18 +40,18 @@
 "n": 3
 },
 {
-"name": "p20_chapter",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s kitchen back door opening onto a garden, a housewife carrying a big bowl of lettuce toward a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs on the lawn, wheelbarrows of cabbages No words anywhere in the image, no signature.",
-"width": 896,
-"height": 1216,
+"name": "p18_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks smiling at the front door of a neighbor's house holding a plate of cookies Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
 "seed": 13044,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p21_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron sitting at a kitchen table writing a menu on a notepad, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking in through the window No words anywhere in the image, no signature.",
+"name": "p18_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks waving from his front lawn, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing behind the house with its long neck rising high over the roof Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13055,
@@ -60,8 +60,8 @@
 "n": 3
 },
 {
-"name": "p25_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie planting cabbage seedlings in a row in a backyard, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth watching No words anywhere in the image, no signature.",
+"name": "p19_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron drawing red gingham curtains across a kitchen window at dinnertime, through the window the huge dark silhouette of a long-necked dinosaur against the evening sky outside Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13066,
@@ -70,18 +70,18 @@
 "n": 3
 },
 {
-"name": "p25_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie hammering a very tall wooden fence post, twice as tall as a man, into the ground beside a vegetable garden, a row of other tall posts already standing, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth watching nearby No words anywhere in the image, no signature.",
-"width": 1216,
-"height": 768,
+"name": "p20_chapter",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s kitchen back door opening onto a garden, a housewife carrying a big bowl of lettuce toward a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs on the lawn, wheelbarrows of cabbages Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 896,
+"height": 1216,
 "seed": 13077,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p25_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie standing next to a tall scarecrow dressed in a man's old gray suit and hat in a vegetable garden, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth looking at the scarecrow curiously No words anywhere in the image, no signature.",
+"name": "p21_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron sitting at a kitchen table writing a menu on a notepad, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking in through the window Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13088,
@@ -90,9 +90,9 @@
 "n": 3
 },
 {
-"name": "p25_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie walking along a chicken-wire garden fence in the morning, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth grazing in the distance No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p24_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, by a 1950s kitchen doorway, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13099,
 "model": "zimage",
@@ -100,8 +100,8 @@
 "n": 3
 },
 {
-"name": "p26_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting places at one end of a long outdoor dinner table with a white tablecloth and chairs on a lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing at the far end of the table No words anywhere in the image, no signature.",
+"name": "p24_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks lifting a wooden crate of lettuce into the back of a pickup truck, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible watching nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13110,
@@ -110,8 +110,8 @@
 "n": 3
 },
 {
-"name": "p26_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a big wooden bowl on a sturdy wooden table on a patio, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting No words anywhere in the image, no signature.",
+"name": "p24_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks handing dollar bills across a wooden counter to a smiling grocer in a white apron at a 1950s grocery store, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible peering in through the open door behind him Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13121,
@@ -120,8 +120,8 @@
 "n": 3
 },
 {
-"name": "p26_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron lifting a large roast from the oven in a 1950s kitchen, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs peeking in through an open window behind No words anywhere in the image, no signature.",
+"name": "p26_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting places at one end of a long outdoor dinner table with a white tablecloth and chairs on a lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing at the far end of the table Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13132,
@@ -130,8 +130,8 @@
 "n": 3
 },
 {
-"name": "p32_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes pinning a plain white card to a wooden fence beside a backyard swimming pool, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth wading in the pool No words anywhere in the image, no signature.",
+"name": "p26_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a big wooden bowl on a sturdy wooden table on a patio, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13143,
@@ -140,8 +140,8 @@
 "n": 3
 },
 {
-"name": "p32_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes holding up a head of lettuce at the edge of a swimming pool, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth swimming toward her No words anywhere in the image, no signature.",
+"name": "p26_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron lifting a large roast from the oven in a 1950s kitchen, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs peeking in through an open window behind Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13154,
@@ -150,18 +150,18 @@
 "n": 3
 },
 {
-"name": "p32_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes standing at the edge of a backyard swimming pool holding a long-handled pool net, scooping floating leaves out of the water, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth standing in the far end of the pool No words anywhere in the image, no signature.",
-"width": 1216,
-"height": 768,
+"name": "p29_chapter",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a backyard with a round metal stock tank, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible lowering its long neck to drink, a boy in a striped shirt holding a garden hose Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 896,
+"height": 1216,
 "seed": 13165,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p32_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes swimming happily in a backyard swimming pool, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth lying on the lawn beside the pool No words anywhere in the image, no signature.",
+"name": "p30_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans spraying water from a garden hose into a metal stock tank as a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible drinks Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13176,
@@ -170,8 +170,8 @@
 "n": 3
 },
 {
-"name": "p32_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes swimming in a backyard swimming pool in the shade of a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth standing in the pool beside her No words anywhere in the image, no signature.",
+"name": "p34_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman in a sundress and a headscarf kneeling on the grass patting one huge round foot of a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible dry with an old striped towel, only the dinosaur's legs and lower body visible Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13187,
@@ -180,9 +180,9 @@
 "n": 3
 },
 {
-"name": "p35_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a freckled ten-year-old boy in a striped t-shirt, smiling, in a backyard with a garden hose, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p34_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman in a sundress and a headscarf turning the knob of a portable radio set on the grass beside the thick legs of a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible, whose long neck rises high out of view Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13198,
 "model": "zimage",
@@ -190,9 +190,9 @@
 "n": 3
 },
 {
-"name": "p35_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans in a yellow raincoat, a yellow rain hat and black galoshes standing at an open back door looking out at the rain, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing in the rainy yard No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p35_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a freckled ten-year-old boy in a striped t-shirt, smiling, in a backyard with a garden hose, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13209,
 "model": "zimage",
@@ -200,8 +200,8 @@
 "n": 3
 },
 {
-"name": "p35_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans in a yellow raincoat holding a green garden hose and spraying water on the muddy legs of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a wet backyard No words anywhere in the image, no signature.",
+"name": "p35_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans in a yellow raincoat, a yellow rain hat and black galoshes standing at an open back door looking out at the rain, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing in the rainy yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13220,
@@ -210,8 +210,8 @@
 "n": 3
 },
 {
-"name": "p35_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans kneeling and laying plain newspapers in a path across a back porch floor toward a garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching from the yard No words anywhere in the image, no signature.",
+"name": "p35_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans in a yellow raincoat holding a green garden hose and spraying water on the muddy legs of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a wet backyard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13231,
@@ -220,29 +220,29 @@
 "n": 3
 },
 {
-"name": "p37_chapter",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a red barn-style garage with straw inside, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in the open doorway, a white picket fence and a 1950s house No words anywhere in the image, no signature.",
-"width": 896,
-"height": 1216,
+"name": "p35_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans kneeling and laying plain newspapers in a path across a back porch floor toward a garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching from the yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
 "seed": 13242,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p38_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, in front of a red-painted garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
-"height": 768,
+"name": "p37_chapter",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a red barn-style garage with straw inside, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in the open doorway, a white picket fence and a 1950s house Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 896,
+"height": 1216,
 "seed": 13253,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p38_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks carrying boxes out of a cluttered 1950s garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting on the driveway No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p38_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, in front of a red-painted garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13264,
 "model": "zimage",
@@ -250,8 +250,8 @@
 "n": 3
 },
 {
-"name": "p38_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks prying wooden trim off a garage doorway with a crowbar, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching nearby No words anywhere in the image, no signature.",
+"name": "p38_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks carrying boxes out of a cluttered 1950s garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting on the driveway Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13275,
@@ -260,8 +260,8 @@
 "n": 3
 },
 {
-"name": "p38_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks on a stepladder hanging a heat lamp from a garage rafter, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching nearby No words anywhere in the image, no signature.",
+"name": "p38_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks prying wooden trim off a garage doorway with a crowbar, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13286,
@@ -270,9 +270,9 @@
 "n": 3
 },
 {
-"name": "p40_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a girl with blonde pigtails in a gingham dress, smiling, in front of a red-painted garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p38_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks on a stepladder hanging a heat lamp from a garage rafter, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13297,
 "model": "zimage",
@@ -280,9 +280,9 @@
 "n": 3
 },
 {
-"name": "p40_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress spreading a patchwork quilt over the back of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in straw in a barn No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p40_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a girl with blonde pigtails in a gingham dress, smiling, in front of a red-painted garage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13308,
 "model": "zimage",
@@ -290,8 +290,8 @@
 "n": 3
 },
 {
-"name": "p40_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress sitting on a hay bale in a barn reading aloud from an open picture book, a lantern hanging on a post above, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in the straw listening No words anywhere in the image, no signature.",
+"name": "p40_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress spreading a patchwork quilt over the back of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in straw in a barn Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13319,
@@ -300,8 +300,8 @@
 "n": 3
 },
 {
-"name": "p40_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress switching on a small lamp in a barn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs sleeping in the straw No words anywhere in the image, no signature.",
+"name": "p40_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress sitting on a hay bale in a barn reading aloud from an open picture book, a lantern hanging on a post above, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in the straw listening Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13330,
@@ -310,9 +310,9 @@
 "n": 3
 },
 {
-"name": "p47_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a gray-haired grandfather with glasses and a bow tie, smiling, on a suburban lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p40_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress switching on a small lamp in a barn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs sleeping in the straw Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13341,
 "model": "zimage",
@@ -320,9 +320,9 @@
 "n": 3
 },
 {
-"name": "p47_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie leading a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs toward the back corner of a yard No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p47_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a gray-haired grandfather with glasses and a bow tie, smiling, on a suburban lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13352,
 "model": "zimage",
@@ -330,8 +330,8 @@
 "n": 3
 },
 {
-"name": "p47_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie clapping his hands and smiling at a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in the corner of a yard No words anywhere in the image, no signature.",
+"name": "p47_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie leading a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs toward the back corner of a yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13363,
@@ -340,8 +340,8 @@
 "n": 3
 },
 {
-"name": "p47_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie with a clothespin on his nose shoveling with a big shovel into a wheelbarrow in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs grazing behind No words anywhere in the image, no signature.",
+"name": "p47_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie clapping his hands and smiling at a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in the corner of a yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13374,
@@ -350,8 +350,8 @@
 "n": 3
 },
 {
-"name": "p47_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie tipping a wheelbarrow into a big wooden compost bin in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing nearby No words anywhere in the image, no signature.",
+"name": "p47_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie with a clothespin on his nose shoveling with a big shovel into a wheelbarrow in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs grazing behind Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13385,
@@ -360,9 +360,9 @@
 "n": 3
 },
 {
-"name": "p51_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, on a suburban lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p47_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie tipping a wheelbarrow into a big wooden compost bin in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13396,
 "model": "zimage",
@@ -370,9 +370,9 @@
 "n": 3
 },
 {
-"name": "p51_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a friendly man in a straw hat pressing the doorbell of a 1950s house front porch, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs peeking around the corner of the house No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p49_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a freckled ten-year-old boy in a striped t-shirt, smiling, on a suburban lawn, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13407,
 "model": "zimage",
@@ -380,8 +380,8 @@
 "n": 3
 },
 {
-"name": "p51_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks pointing to a mat in a front hallway, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs stepping onto it No words anywhere in the image, no signature.",
+"name": "p49_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible lowering its long neck to sniff a long wooden telephone pole lying on the grass of a field, a ten-year-old boy in a striped t-shirt and jeans standing beside the pole Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13418,
@@ -390,8 +390,8 @@
 "n": 3
 },
 {
-"name": "p51_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks opening a front door a little, smiling, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting behind him No words anywhere in the image, no signature.",
+"name": "p49_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans pointing across a wide field, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible walking away across the field to fetch Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13429,
@@ -400,8 +400,8 @@
 "n": 3
 },
 {
-"name": "p51_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling mailman in a blue uniform and cap holding out a biscuit at a front door, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs sniffing the biscuit No words anywhere in the image, no signature.",
+"name": "p49_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans cheering with both arms up in a field, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible walking toward him holding one end of a long wooden pole in its mouth Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13440,
@@ -410,19 +410,19 @@
 "n": 3
 },
 {
-"name": "p52_chapter",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cozy barn interior with straw bales and a lantern, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying down resting, a grandmother holding a big thermometer beside it No words anywhere in the image, no signature.",
-"width": 896,
-"height": 1216,
+"name": "p51_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, on a suburban lawn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
+"height": 768,
 "seed": 13451,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p54_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a barn with straw, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p51_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a friendly man in a straw hat pressing the doorbell of a 1950s house front porch, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs peeking around the corner of the house Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13462,
 "model": "zimage",
@@ -430,8 +430,8 @@
 "n": 3
 },
 {
-"name": "p54_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron sitting on porch steps talking into a black telephone receiver with a long cord, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying on the grass in front of her No words anywhere in the image, no signature.",
+"name": "p51_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks pointing to a mat in a front hallway, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs stepping onto it Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13473,
@@ -440,8 +440,8 @@
 "n": 3
 },
 {
-"name": "p54_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron on a telephone reading from a notebook, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking in through a window behind her No words anywhere in the image, no signature.",
+"name": "p51_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks opening a front door a little, smiling, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs waiting behind him Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13484,
@@ -450,8 +450,8 @@
 "n": 3
 },
 {
-"name": "p54_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron holding a coffee pot and a cup at an open front door, handing coffee to a surprised veterinarian with a black doctor's bag, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in the yard behind No words anywhere in the image, no signature.",
+"name": "p51_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a smiling mailman in a blue uniform and cap holding out a biscuit at a front door, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs sniffing the biscuit Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13495,
@@ -460,19 +460,19 @@
 "n": 3
 },
 {
-"name": "p58_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a teenage girl with a ponytail in a pastel sweater, smiling, in a barn with straw, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
-"height": 768,
+"name": "p52_chapter",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a cozy barn interior with straw bales and a lantern, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying down resting, a grandmother holding a big thermometer beside it Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 896,
+"height": 1216,
 "seed": 13506,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p58_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes walking slowly across a backyard lawn, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth walking behind her No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p54_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a barn with straw, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13517,
 "model": "zimage",
@@ -480,8 +480,8 @@
 "n": 3
 },
 {
-"name": "p58_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes rolling a big striped beach ball across a lawn toward a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth, the dinosaur nudging the ball with its flat bill No words anywhere in the image, no signature.",
+"name": "p54_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron sitting on porch steps talking into a black telephone receiver with a long cord, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying on the grass in front of her Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13528,
@@ -490,8 +490,8 @@
 "n": 3
 },
 {
-"name": "p58_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes holding a garden hose so a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth can drink from the stream of water, on a shady sidewalk No words anywhere in the image, no signature.",
+"name": "p54_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron on a telephone reading from a notebook, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking in through a window behind her Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13539,
@@ -500,28 +500,28 @@
 "n": 3
 },
 {
-"name": "p59_chapter",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s station wagon pulling a flatbed trailer carrying a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs along a desert highway, red rock mesas No words anywhere in the image, no signature.",
-"width": 896,
-"height": 1216,
+"name": "p54_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron holding a coffee pot and a cup at an open front door, handing coffee to a surprised veterinarian with a black doctor's bag, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in the yard behind Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
 "seed": 13550,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p60_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks standing beside a long wooden flatbed trailer, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking at it curiously No words anywhere in the image, no signature.",
-"width": 1216,
-"height": 768,
+"name": "p59_chapter",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s station wagon pulling a flatbed trailer carrying a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs along a desert highway, red rock mesas Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 896,
+"height": 1216,
 "seed": 13561,
 "model": "zimage",
 "refine": 0.35,
 "n": 3
 },
 {
-"name": "p60_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking backwards up a wooden plank ramp onto a flatbed trailer holding out a green cabbage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs following him up the ramp No words anywhere in the image, no signature.",
+"name": "p60_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks standing beside a long wooden flatbed trailer, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking at it curiously Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13572,
@@ -530,8 +530,8 @@
 "n": 3
 },
 {
-"name": "p60_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks studying a road atlas by a country roadside, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking over his shoulder No words anywhere in the image, no signature.",
+"name": "p60_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking backwards up a wooden plank ramp onto a flatbed trailer holding out a green cabbage, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs following him up the ramp Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13583,
@@ -540,9 +540,9 @@
 "n": 3
 },
 {
-"name": "p61_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, on a small town street, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p60_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks studying a road atlas by a country roadside, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs looking over his shoulder Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13594,
 "model": "zimage",
@@ -550,8 +550,8 @@
 "n": 3
 },
 {
-"name": "p61_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron pushing a striped beach umbrella into the sand on an empty beach in the early morning light, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth standing beside her No words anywhere in the image, no signature.",
+"name": "p64_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes sitting in a 1950s car at a drive-in movie theater at night, hooking a metal drive-in speaker onto the car window, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing beside the car Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13605,
@@ -560,8 +560,8 @@
 "n": 3
 },
 {
-"name": "p61_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron standing at the water's edge on a beach watching a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth paddling in small shallow waves No words anywhere in the image, no signature.",
+"name": "p64_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes sitting on the hood of a 1950s sedan at a drive-in movie at night with a blanket around her shoulders, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible lying on the grass beside the car Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13616,
@@ -570,8 +570,8 @@
 "n": 3
 },
 {
-"name": "p61_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron kneeling with a sand bucket on a beach watching a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth digging a big hole in the sand with its front feet No words anywhere in the image, no signature.",
+"name": "p64_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes driving a 1950s convertible slowly down a moonlit country road, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible walking behind the car Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13627,
@@ -580,9 +580,9 @@
 "n": 3
 },
 {
-"name": "p61_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron kneeling on a beach blanket unwrapping sandwiches from a wicker picnic basket, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth eating watermelons from a wooden crate nearby No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p70_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a girl with blonde pigtails in a gingham dress, smiling, in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13638,
 "model": "zimage",
@@ -590,9 +590,9 @@
 "n": 3
 },
 {
-"name": "p70_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a girl with blonde pigtails in a gingham dress, smiling, in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p70_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress leading a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs toward a red barn under dark storm clouds Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13649,
 "model": "zimage",
@@ -600,8 +600,8 @@
 "n": 3
 },
 {
-"name": "p70_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress leading a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs toward a red barn under dark storm clouds No words anywhere in the image, no signature.",
+"name": "p70_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress switching on a portable radio in a barn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in straw nervously Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13660,
@@ -610,8 +610,8 @@
 "n": 3
 },
 {
-"name": "p70_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress switching on a portable radio in a barn, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying in straw nervously No words anywhere in the image, no signature.",
+"name": "p70_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress sitting in straw beside a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a barn lit by a lantern Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13671,
@@ -620,8 +620,8 @@
 "n": 3
 },
 {
-"name": "p70_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a girl with pigtails in a gingham dress sitting in straw beside a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a barn lit by a lantern No words anywhere in the image, no signature.",
+"name": "p71_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks lifting a bushel basket full of green cabbages into the open trunk of a 1950s station wagon, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible watching Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13682,
@@ -630,9 +630,9 @@
 "n": 3
 },
 {
-"name": "p74_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p71_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks handing money to a shopkeeper in an apron in front of a store with a torn striped awning, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing in the street looking sorry Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13693,
 "model": "zimage",
@@ -640,9 +640,9 @@
 "n": 3
 },
 {
-"name": "p74_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron walking a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs on a leash along a sidewalk with one hand while pushing a baby carriage with the other No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p74_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a smiling woman with curled auburn hair in a blue dress, smiling, in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13704,
 "model": "zimage",
@@ -650,8 +650,8 @@
 "n": 3
 },
 {
-"name": "p74_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying asleep on a lawn beside a baby carriage, a woman with curled hair in a blue dress and apron sitting on a bench nearby No words anywhere in the image, no signature.",
+"name": "p74_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron walking a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs on a leash along a sidewalk with one hand while pushing a baby carriage with the other Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13715,
@@ -660,8 +660,8 @@
 "n": 3
 },
 {
-"name": "p76_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks leading a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth to the corner of a big overgrown green lawn No words anywhere in the image, no signature.",
+"name": "p74_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs lying asleep on a lawn beside a baby carriage, a woman with curled hair in a blue dress and apron sitting on a bench nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13726,
@@ -670,9 +670,9 @@
 "n": 3
 },
 {
-"name": "p76_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks relaxing in a deck chair reading a newspaper, a Parasaurolophus dinosaur, a large green and tan striped reptile with a long thick tail, a wide flat toothless duck bill like a duck's beak, one long hollow tube crest curving backwards from the back of its skull, closed mouth grazing the long grass in the background behind him No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p77_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a gray-haired grandfather with glasses and a bow tie, smiling, on a front porch with bunting, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13737,
 "model": "zimage",
@@ -680,8 +680,8 @@
 "n": 3
 },
 {
-"name": "p78_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron frosting a huge round carrot cake as big as a tire on a picnic table, a sheet cake beside it, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching eagerly No words anywhere in the image, no signature.",
+"name": "p77_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie raking leaves on a lawn, a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible holding the handle of a wicker leaf basket gently in its mouth Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13748,
@@ -690,8 +690,8 @@
 "n": 3
 },
 {
-"name": "p78_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron tying colorful balloons to the horns of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a backyard, streamers on the fence No words anywhere in the image, no signature.",
+"name": "p77_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible holding a broom with a sponge tied to it in its mouth, scrubbing an upstairs window of a house, a gray-haired grandfather in a vest and bow tie watching from the lawn Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13759,
@@ -700,8 +700,8 @@
 "n": 3
 },
 {
-"name": "p78_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron placing a pointed paper party hat on the head of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs between its horns No words anywhere in the image, no signature.",
+"name": "p78_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron frosting a huge round carrot cake as big as a tire on a picnic table, a sheet cake beside it, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching eagerly Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13770,
@@ -710,8 +710,8 @@
 "n": 3
 },
 {
-"name": "p78_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron and three children in party hats singing around a birthday cake with candles in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs wearing a party hat No words anywhere in the image, no signature.",
+"name": "p78_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron tying colorful balloons to the horns of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs in a backyard, streamers on the fence Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13781,
@@ -720,8 +720,8 @@
 "n": 3
 },
 {
-"name": "p78_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a big carrot cake on the grass in front of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs wearing a party hat No words anywhere in the image, no signature.",
+"name": "p78_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron placing a pointed paper party hat on the head of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs between its horns Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13792,
@@ -730,8 +730,8 @@
 "n": 3
 },
 {
-"name": "p78_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron popping a balloon with a pin far away at the end of a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs asleep on the lawn No words anywhere in the image, no signature.",
+"name": "p78_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron and three children in party hats singing around a birthday cake with candles in a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs wearing a party hat Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13803,
@@ -740,8 +740,8 @@
 "n": 3
 },
 {
-"name": "p16_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans standing proudly beside a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a backyard, holding a hand-painted name sign No words anywhere in the image, no signature.",
+"name": "p78_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron setting a big carrot cake on the grass in front of a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs wearing a party hat Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13814,
@@ -750,8 +750,8 @@
 "n": 3
 },
 {
-"name": "p39_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a short-sleeved shirt and a straw hat painting a tall heavy timber fence white with a brush, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby No words anywhere in the image, no signature.",
+"name": "p78_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron popping a balloon with a pin far away at the end of a backyard, a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs asleep on the lawn Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13825,
@@ -760,8 +760,8 @@
 "n": 3
 },
 {
-"name": "p39_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail leaning against a tall white timber fence that holds firm, a man in a short-sleeved shirt and a straw hat watching with arms folded No words anywhere in the image, no signature.",
+"name": "p80_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman in a sundress and a headscarf looking through a camera on a tripod on a lawn, a family of four posing in front of a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible in front of a house Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13836,
@@ -770,8 +770,8 @@
 "n": 3
 },
 {
-"name": "p53_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks stretching a tape measure along the length of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail on a lawn No words anywhere in the image, no signature.",
+"name": "p81_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans hugging one huge leg of a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible in a green valley, holding a white handkerchief Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13847,
@@ -780,8 +780,8 @@
 "n": 3
 },
 {
-"name": "p53_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks with a clipboard watching a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail walk across a backyard lawn No words anywhere in the image, no signature.",
+"name": "p16_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a ten-year-old boy in a striped t-shirt and jeans standing proudly beside a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a backyard, holding a hand-painted name sign Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13858,
@@ -790,8 +790,8 @@
 "n": 3
 },
 {
-"name": "p53_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks giving a cabbage to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a backyard, smiling No words anywhere in the image, no signature.",
+"name": "p39_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a short-sleeved shirt and a straw hat painting a tall heavy timber fence white with a brush, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13869,
@@ -800,8 +800,8 @@
 "n": 3
 },
 {
-"name": "p65_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie polishing the orange back plates of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail with a cloth in a barnyard No words anywhere in the image, no signature.",
+"name": "p39_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail leaning against a tall white timber fence that holds firm, a man in a short-sleeved shirt and a straw hat watching with arms folded Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13880,
@@ -810,8 +810,8 @@
 "n": 3
 },
 {
-"name": "p65_s2",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie hanging a painted wooden name sign on a fence at a county fair, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail behind the fence No words anywhere in the image, no signature.",
+"name": "p53_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks stretching a tape measure along the length of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail on a lawn Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13891,
@@ -820,8 +820,8 @@
 "n": 3
 },
 {
-"name": "p65_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie leading a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail slowly around a fairground ring by a rope halter No words anywhere in the image, no signature.",
+"name": "p53_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks with a clipboard watching a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail walk across a backyard lawn Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13902,
@@ -830,8 +830,8 @@
 "n": 3
 },
 {
-"name": "p65_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie pinning a blue ribbon rosette on a halter of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail at a fair No words anywhere in the image, no signature.",
+"name": "p53_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks giving a cabbage to a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a backyard, smiling Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13913,
@@ -840,9 +840,9 @@
 "n": 3
 },
 {
-"name": "p65_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a gray-haired grandfather with glasses and a bow tie, smiling, on a small town street, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p65_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie polishing the orange back plates of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail with a cloth in a barnyard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 13924,
 "model": "zimage",
@@ -850,8 +850,8 @@
 "n": 3
 },
 {
-"name": "p69_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks carrying a steaming bucket across a snowy yard toward a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail No words anywhere in the image, no signature.",
+"name": "p65_s2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie hanging a painted wooden name sign on a fence at a county fair, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail behind the fence Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13935,
@@ -860,8 +860,8 @@
 "n": 3
 },
 {
-"name": "p69_s6",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail wearing a striped scarf along a snowy country lane at midday No words anywhere in the image, no signature.",
+"name": "p65_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie leading a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail slowly around a fairground ring by a rope halter Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13946,
@@ -870,8 +870,8 @@
 "n": 3
 },
 {
-"name": "p79_s1",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking along a snowy sidewalk while a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail carries a Christmas tree on its back No words anywhere in the image, no signature.",
+"name": "p65_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie pinning a blue ribbon rosette on a halter of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail at a fair Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13957,
@@ -880,9 +880,9 @@
 "n": 3
 },
 {
-"name": "p79_s3",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks standing on a ladder by a tall outdoor Christmas tree in a snowy yard, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing beside the tree No words anywhere in the image, no signature.",
-"width": 1216,
+"name": "p65_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a gray-haired grandfather with glasses and a bow tie, smiling, on a small town street, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
 "height": 768,
 "seed": 13968,
 "model": "zimage",
@@ -890,8 +890,8 @@
 "n": 3
 },
 {
-"name": "p79_s4",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks hanging a red ornament on one of the back plates of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a snowy yard No words anywhere in the image, no signature.",
+"name": "p69_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks carrying a steaming bucket across a snowy yard toward a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13979,
@@ -900,8 +900,8 @@
 "n": 3
 },
 {
-"name": "p79_s5",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks tying a big red ribbon bow onto the tail of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a snowy yard No words anywhere in the image, no signature.",
+"name": "p69_s6",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail wearing a striped scarf along a snowy country lane at midday Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
 "width": 1216,
 "height": 768,
 "seed": 13990,
@@ -910,11 +910,51 @@
 "n": 3
 },
 {
-"name": "p79_portrait",
-"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, on a front porch with bunting, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing behind in the background, only one person No words anywhere in the image, no signature.",
-"width": 768,
+"name": "p79_s1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks walking along a snowy sidewalk while a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail carries a Christmas tree on its back Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
 "height": 768,
 "seed": 14001,
+"model": "zimage",
+"refine": 0.35,
+"n": 3
+},
+{
+"name": "p79_s3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks standing on a ladder by a tall outdoor Christmas tree in a snowy yard, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing beside the tree Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 14012,
+"model": "zimage",
+"refine": 0.35,
+"n": 3
+},
+{
+"name": "p79_s4",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks hanging a red ornament on one of the back plates of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a snowy yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 14023,
+"model": "zimage",
+"refine": 0.35,
+"n": 3
+},
+{
+"name": "p79_s5",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a cardigan and slacks tying a big red ribbon bow onto the tail of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a snowy yard Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 14034,
+"model": "zimage",
+"refine": 0.35,
+"n": 3
+},
+{
+"name": "p79_portrait",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, visible painterly brush strokes, rich dark saturated colors, warm lamplight, head and shoulders portrait of a friendly man in his thirties in a cardigan, smiling, on a front porch with bunting, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail standing behind in the background, only one person Nothing else on the ground, no boxes, no crates, no signs, no words, no signature.",
+"width": 768,
+"height": 768,
+"seed": 14045,
 "model": "zimage",
 "refine": 0.35,
 "n": 3

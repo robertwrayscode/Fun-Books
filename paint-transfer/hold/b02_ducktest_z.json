@@ -1,0 +1,62 @@
+[
+{
+"name": "p25_s1_a",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie planting cabbage seedlings in a row in a backyard, a giant plant-eating reptile as big as an elephant, shaped like a huge kangaroo-lizard standing on four legs with a long thick tail, its head long and gentle like a horse's head ending in a wide flat toothless duck bill, one long smooth tube-shaped horn sweeping straight backwards from the top of its head like a trombone pipe, green and tan stripes watching Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15000,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+},
+{
+"name": "p25_s1_b",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie planting cabbage seedlings in a row in a backyard, a Parasaurolophus, a museum-accurate duck-billed hadrosaur dinosaur seen from the side, walking on four legs, a long horse-like face with a flat duck bill, a single long curved hollow crest pointing backwards from the back of its skull, no horns, no frill, no teeth, green with tan stripes, the whole animal visible watching Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15007,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+},
+{
+"name": "p25_s1_c",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie planting cabbage seedlings in a row in a backyard, a gentle duck-billed dinosaur as big as a bus, with a long face like a horse that ends in a broad flat duck's bill, a single long backward-pointing tube crest on its head, no horns, no frill, mouth closed, green with tan stripes, standing on four legs watching Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15014,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+},
+{
+"name": "p58_s2_a",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes rolling a big striped beach ball across a lawn toward a giant plant-eating reptile as big as an elephant, shaped like a huge kangaroo-lizard standing on four legs with a long thick tail, its head long and gentle like a horse's head ending in a wide flat toothless duck bill, one long smooth tube-shaped horn sweeping straight backwards from the top of its head like a trombone pipe, green and tan stripes Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15021,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+},
+{
+"name": "p58_s2_b",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes rolling a big striped beach ball across a lawn toward a Parasaurolophus, a museum-accurate duck-billed hadrosaur dinosaur seen from the side, walking on four legs, a long horse-like face with a flat duck bill, a single long curved hollow crest pointing backwards from the back of its skull, no horns, no frill, no teeth, green with tan stripes, the whole animal visible Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15028,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+},
+{
+"name": "p58_s2_c",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a teenage girl in a poodle skirt and saddle shoes rolling a big striped beach ball across a lawn toward a gentle duck-billed dinosaur as big as a bus, with a long face like a horse that ends in a broad flat duck's bill, a single long backward-pointing tube crest on its head, no horns, no frill, mouth closed, green with tan stripes, standing on four legs Nothing else on the ground, no boxes, no signs, no words, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 15035,
+"model": "zimage",
+"refine": 0.35,
+"n": 2
+}
+]
