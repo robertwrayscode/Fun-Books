@@ -1,0 +1,36 @@
+{
+"jobs": [
+{
+"name": "p38_s3_v0",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s front hall at night with a doormat inside the front door, on the doormat stand three little Christmas elves in green felt tunics, pointed green felt hats and curly-toed green shoes, short elderly men with wrinkled faces, gray sideburns and pointed ears, each elf standing on one leg and wiping the sole of his other curly-toed shoe on the doormat. Behind them, much taller, a father in a red cardigan points the way to the living room where a Christmas tree glows. The elves wear green, only the father wears red. No lettering anywhere. Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 13500,
+"style": "dark"
+},
+{
+"name": "p38_s3_v1",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s front hall at night with a doormat inside the front door, on the doormat stand three little Christmas elves in green felt tunics, pointed green felt hats and curly-toed green shoes, short elderly men with wrinkled faces, gray sideburns and pointed ears, each elf standing on one leg and wiping the sole of his other curly-toed shoe on the doormat. Behind them, much taller, a father in a red cardigan points the way to the living room where a Christmas tree glows. The elves wear green, only the father wears red. No lettering anywhere. Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 13518,
+"style": "dark"
+},
+{
+"name": "p38_s3_v2",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s front hall at night with a doormat inside the front door, on the doormat stand three little Christmas elves in green felt tunics, pointed green felt hats and curly-toed green shoes, short elderly men with wrinkled faces, gray sideburns and pointed ears, each elf standing on one leg and wiping the sole of his other curly-toed shoe on the doormat. Behind them, much taller, a father in a red cardigan points the way to the living room where a Christmas tree glows. The elves wear green, only the father wears red. No lettering anywhere. Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 13536,
+"style": "dark"
+},
+{
+"name": "p38_s3_v3",
+"prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a 1950s front hall at night with a doormat inside the front door, on the doormat stand three little Christmas elves in green felt tunics, pointed green felt hats and curly-toed green shoes, short elderly men with wrinkled faces, gray sideburns and pointed ears, each elf standing on one leg and wiping the sole of his other curly-toed shoe on the doormat. Behind them, much taller, a father in a red cardigan points the way to the living room where a Christmas tree glows. The elves wear green, only the father wears red. No lettering anywhere. Natural hands, every person has exactly two arms and two hands. Every paper, sign, label and box is plain with no letters at all. No words anywhere in the image, no signature.",
+"width": 1216,
+"height": 768,
+"seed": 13554,
+"style": "dark"
+}
+]
+}
