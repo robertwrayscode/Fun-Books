@@ -1,0 +1,22 @@
+[
+ {
+  "name": "p77_s3",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a museum-accurate Brachiosaurus, an enormous four-legged long-necked dinosaur like a giant giraffe-shaped reptile, its very long neck stretched high, a tiny head at the top with a closed mouth, front legs longer than the back legs, the whole animal visible its head raised to the upstairs window of a house, gripping the wooden handle of a long broom crosswise in its jaws, the broom head with a yellow sponge tied to it pressed against the upstairs window glass; below on the lawn a gray-haired grandfather in a vest and bow tie stands with his hands empty, watching. Nothing else on the ground, no signs, no words, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 24771,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p78_s1",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a woman with curled hair in a blue dress and apron frosting an enormous round orange carrot cake as wide as an automobile wheel, the cake itself is huge, sitting on a long wooden picnic table; next to it on the same table a flat rectangular white-frosted sheet cake for the children; no tires anywhere; a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs watching eagerly. Nothing else on the ground, no signs, no words, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 24781,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ }
+]
