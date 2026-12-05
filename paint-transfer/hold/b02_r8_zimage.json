@@ -1,0 +1,32 @@
+[
+ {
+  "name": "p16_s6",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. in a backyard, a ten-year-old boy in a striped t-shirt and jeans stands proudly beside a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail; the boy holds up in both hands a small blank white wooden board with nothing painted on it. Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 25161,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p39_s5",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a man in a short-sleeved shirt and a straw hat brushing white paint onto a tall solid wall-like fence built of thick heavy horizontal timber beams stacked like railroad ties, no pickets, no gaps; a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby. Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 25395,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p78_s5",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. at a backyard birthday party a woman with curled hair in a blue dress and apron hands slices of carrot cake on small plates to three happy children in paper party hats; a big carrot cake sits on a picnic table; a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs wearing a party hat waits patiently behind them. Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 25785,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ }
+]
