@@ -28,5 +28,15 @@
   "model": "zimage",
   "refine": 0.35,
   "n": 3
+ },
+ {
+  "name": "p65_s2",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie hanging a blank white wooden board with nothing painted on it on a fence at a county fair, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is very small and narrow like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail behind the fence Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 26521,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
  }
 ]
