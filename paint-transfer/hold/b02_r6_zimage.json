@@ -1,0 +1,22 @@
+[
+ {
+  "name": "p47_s5",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a large square slatted wooden compost bin full of dark soil and leaves stands in the middle of a backyard vegetable garden; a gray-haired grandfather in a vest and bow tie tips a wooden wheelbarrow of garden scraps into the compost bin; a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs standing nearby watching. Nothing else on the ground, no signs, no words, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 23396,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p59_chapter",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. seen from the side on a desert highway: a 1950s station wagon tows a long low open flatbed trailer behind it; standing on the flatbed trailer, far behind the car, is a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs; the car roof is empty; red rock mesas behind. Nothing else on the ground, no signs, no words, no signature.",
+  "width": 896,
+  "height": 1216,
+  "seed": 23561,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ }
+]
