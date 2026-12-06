@@ -1,0 +1,12 @@
+[
+ {
+  "name": "p59_chapter",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. low view from behind and to the side on a straight desert highway: in the foreground a long low flatbed trailer only knee-high off the road, and standing on that trailer a Triceratops dinosaur, a huge scaly green-brown reptile with a long thick lizard tail, a lizard-like head ending in a hooked toothless parrot beak, a wide solid bony shield frill rising behind its head, two long brow horns pointing forward and one small horn on its beak, four sturdy legs; far ahead down the road, small in the distance, a 1950s station wagon tows the trailer with a long hitch bar; the car is small and far away, nothing on the car roof; red rock mesas. Plain road, no boxes, no crates, no lettering, no signature.",
+  "width": 896,
+  "height": 1216,
+  "seed": 33561,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ }
+]
