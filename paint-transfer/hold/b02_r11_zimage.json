@@ -1,0 +1,82 @@
+[
+ {
+  "name": "p16_s2",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a ten-year-old boy in a striped t-shirt and jeans pointing at the back plates of a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail in a backyard, counting Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29000,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p36_s1",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. a gray-haired grandfather in a vest and bow tie tying a canvas awning between a garage and a tree, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail resting under it Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29007,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p36_s3",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a gray-haired grandfather in a vest and bow tie rolling a big watermelon across the lawn toward a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29014,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p36_s6",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a gray-haired grandfather in a vest and bow tie wiping his brow with a handkerchief, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail lying contentedly in the shade Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29021,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p39_s1",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a man in a short-sleeved shirt and a straw hat stretching a string line between stakes along a backyard property line, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29028,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p39_s2",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a man in a short-sleeved shirt and a straw hat digging a post hole with a post-hole digger in a backyard, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29035,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p39_s3",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a man in a short-sleeved shirt and a straw hat pouring concrete from a wheelbarrow into a hole around a thick square railroad-tie post standing upright, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29042,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ },
+ {
+  "name": "p39_s4",
+  "prompt": "Realistic mid-century American magazine illustration, oil and gouache on board, realistic adult proportions and lifelike faces, visible painterly brush strokes, dark moody background, deep shadows, rich dark saturated colors, dramatic warm lamplight, full-bleed. one person alone with one dinosaur, a man in a short-sleeved shirt and a straw hat bolting the third thick heavy horizontal timber rail onto upright railroad-tie fence posts, two timber rails already bolted below, no pickets, a Stegosaurus, a plant-eating dinosaur that walks on all four legs like a huge lizard, its head is tiny, very small and narrow, much smaller than a horse head, like a turtle's head with a beak and no teeth, held low near the grass, two rows of large flat diamond-shaped plates standing up along its arched back, four long spikes on the tip of its tail watching nearby Plain grass ground, no boxes, no crates, no lettering, no signature.",
+  "width": 1216,
+  "height": 768,
+  "seed": 29049,
+  "model": "zimage",
+  "refine": 0.35,
+  "n": 3
+ }
+]
