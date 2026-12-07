@@ -33,7 +33,9 @@
     { key: 'easter', band: 'Bunny', color: '#6E4A86', h: 'easter-bunny/', t: 'Etiquette for the Easter Bunny Infestation',
       c: ['There are forty rabbits on the lawn!', 'The Easter Bunny is asleep in the guest room!', 'There is an egg in the piano!'] },
     { key: 'halloween', band: 'Spook', color: '#C8641E', h: 'haunted-halloween/', t: 'The Family Guide to a Haunted Halloween',
-      c: ['There is a werewolf at the front door!', 'The ghost is stuck in the vacuum cleaner!', 'The mummy is unraveling on the porch!'] }
+      c: ['There is a werewolf at the front door!', 'The ghost is stuck in the vacuum cleaner!', 'The mummy is unraveling on the porch!'] },
+    { key: 'july', band: 'Yankee', color: '#1F3A6B', h: 'fourth-of-july/', t: 'The Backyard Guide to a Fourth of July',
+      c: ['Uncle Sam is coming on the 4:15!', 'There is a bald eagle on the TV antenna!', 'Ben Franklin is flying a kite in the thunderstorm!'] }
   ];
   var CALM = ['Don’t panic, dear. Reach for', 'Keep calm and fetch', 'Mother knows just the thing:', 'Doctor’s orders! Read', 'Chin up, chum. You need'];
   var WAITING = ['Warming up the tubes…', 'Tuning past the polka hour…', 'Consulting Mother…', 'Asking the milkman…', 'Checking the almanac…', 'Jiggling the antenna…'];
