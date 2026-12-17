@@ -37,7 +37,9 @@
     { key: 'july', band: 'Yankee', color: '#1F3A6B', h: 'fourth-of-july/', t: 'The Backyard Guide to a Fourth of July',
       c: ['Uncle Sam is coming on the 4:15!', 'There is a bald eagle on the TV antenna!', 'Ben Franklin is flying a kite in the thunderstorm!'] },
     { key: 'newyear', band: 'Midnight', color: '#2C3E66', h: 'new-years-eve/', t: 'The Family Guide to Surviving New Year’s Eve',
-      c: ['Father Time is asleep in the armchair!', 'There is a baby in a top hat on the doorstep!', 'The town’s big ball is rolling down Maple Street!'] }
+      c: ['Father Time is asleep in the armchair!', 'There is a baby in a top hat on the doorstep!', 'The town’s big ball is rolling down Maple Street!'] },
+    { key: 'valentine', band: 'Sweetheart', color: '#8B1E2D', h: 'valentines-day/', t: 'The Family Guide to Surviving Valentine’s Day',
+      c: ['Cupid is stuck on the curtain rod again!', 'The vacuum cleaner is in love with the dog!', 'Three hundred roses are coming up the front walk!'] }
   ];
   var CALM = ['Don’t panic, dear. Reach for', 'Keep calm and fetch', 'Mother knows just the thing:', 'Doctor’s orders! Read', 'Chin up, chum. You need'];
   var WAITING = ['Warming up the tubes…', 'Tuning past the polka hour…', 'Consulting Mother…', 'Asking the milkman…', 'Checking the almanac…', 'Jiggling the antenna…'];
