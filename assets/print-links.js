@@ -25,7 +25,8 @@ window.FUN_BOOKS_PRINT = {
   thanksgiving: { amazon: "", lulu: "" },  // The Housewife's Guide to a Dangerous Thanksgiving
   easter:      { amazon: "", lulu: "" },  // Etiquette for the Easter Bunny Infestation
   halloween:   { amazon: "", lulu: "" },  // The Family Guide to a Haunted Halloween
-  july:        { amazon: "", lulu: "" }   // The Backyard Guide to a Fourth of July
+  july:        { amazon: "", lulu: "" },  // The Backyard Guide to a Fourth of July
+  newyear:     { amazon: "", lulu: "" }   // The Family Guide to Surviving New Year's Eve
 };
 
 /* --- Nothing below needs editing. ---------------------------------------
